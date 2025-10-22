@@ -1,0 +1,12 @@
+BARC..............BARC              BITSTO............BITS
+GENBAR............BARC              GENSTR............BARC
+_STRSUB...........SUBST             
+
+BITS              Offset: 00000010H  Code and data size: 39H
+  BITSTO          
+
+SUBST             Offset: 00000230H  Code and data size: 4cH
+  _STRSUB         
+
+BARC              Offset: 00000470H  Code and data size: b926H
+  BARC              GENBAR            GENSTR          

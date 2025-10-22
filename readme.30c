@@ -1,0 +1,120 @@
+CA-Clipper Tools
+Version 3.0c
+Real and Protected Mode Upgrade
+February 2000
+
+This is a maintenance release of fixes that were made to CA-Clipper Tools 3.0b
+in both REAL MODE and PROTECTED MODE versions. It also includes a utility to 
+make these updates to existing executables if the source files are no longer 
+available.
+
+You should have the following products installed before continuing:
+
+  * CA-Clipper Tools, Version 3.0b (REAL MODE)
+  * CA-Clipper 5.2x and/or CA-Clipper 5.3
+
+or
+
+  * CA-Clipper Tools, Version 3.0b (PROTECTED MODE)
+  * CA-Clipper 5.2x and/or CA-Clipper 5.3
+  * For PROTECTED MODE operation, you should also have a compatible
+    protected mode linker for CA-Clipper such as: CA-Clipper ExoSpace,
+    Blinker or CauseWay.
+
+or
+
+  * CA-Clipper Tools, Version 3.0b (REAL MODE)
+  * CA-Clipper Tools, Version 3.0b (PROTECTED MODE)
+  * CA-Clipper 5.2x and/or CA-Clipper 5.3
+  * For PROTECTED MODE operation, you should also have a compatible
+    protected mode linker for CA-Clipper such as: CA-Clipper ExoSpace,
+    Blinker or CauseWay.
+
+NOTE: It is highly recommended that you back up the subdirectories of the 
+CA-Clipper Tools product before performing this upgrade.
+
+
+=============================================================================
+
+
+Installation Instructions
+-------------------------
+
+To perform this upgrade:
+
+1. Copy the T30B_30C.RTP file into the root of your Tools directory. Ex:
+   C:\CATOOLS
+
+3. At the DOS prompt type:
+   PATCH T30B_30C.RTP
+
+The patch utility will patch the necessary files to bring you up to the Tools 
+3.0c release level. 
+
+NOTE:  If you do not have both the Clipper 5.2- and Clipper 5.3-compatible 
+versions of CA-Clipper Tools installed, you will get warnings on the missing 
+files.
+
+
+=============================================================================
+
+
+List of Installed Files
+-----------------------
+
+File            File description
+----            ----------------
+CT.LIB          CA-Clipper Tools REAL MODE library.
+                CT.LIB     389567  Feb-8-2000  3:52a ( For CA-Clipper 5.2 )
+                CT.LIB     398783  Feb-8-2000  3:53a ( For CA-Clipper 5.3 )
+
+CTP.LIB         CA-Clipper Tools PROTECTED MODE library.
+                CTP.LIB    435365  Feb-8-2000  3:52a ( For CA-Clipper 5.2 )
+                CTP.LIB    436389  Feb-8-2000  3:53a ( For CA-Clipper 5.3 )
+
+CPPATCH.EXE     Patch utility for executables
+                CPPATCH.EXE 21460  Feb-8-2000  3:53a ( For both 5.2 and 5.3 )
+
+
+=============================================================================
+
+
+The Following Y2K Problems are Fixed
+--------------------------------
+
+1.  ADDMONTH() returning an incorrect value if no first argument is specified.
+2.  BOM() returning an empty date if no argument is specified.
+3.  BOQ() returning an empty date if no argument is specified.
+4.  BOY() returning 01/01/1910 if no argument is specified.
+5.  DOY() returning a negative number if no argument is specified.
+6.  EOM() returning an empty date if no argument is specified.
+7.  EOQ() returning an empty date if no argument is specified.
+8.  EOY() returning 12/31/1910 if no argument is specified.
+9.  LASTDAYOM() returning 0 if no argument is specified.
+10. QUARTER() returning 0 if no argument is specified.
+11. NNETSDATE() returning an incorrect date in real mode.
+
+
+=============================================================================
+
+
+CPPATCH Utility for executables 
+-------------------------------
+The zip file contains an additional patch utility (cppatch.exe) for applying 
+the fixes to executables (not recommended if source code is available). It can
+be a useful tool for people who lost their old Clipper/Tools source files. 
+
+CPPatch.exe performs a Y2K patch for applications created by CA-Clipper + 
+CA-Clipper Tools. This utility only addresses items 1 through 10 above.  It does 
+NOT address NNETSDATE() issues. To take advantage of the NNETSDATE() fix, you
+must relink the program's object files with one of the new libraries.
+
+NOTE:  You MUST create a backup copy of the executable before using this utility! 
+Failure to do so could result in permanent loss of data!
+
+To use the CPPATCH utility, make a backup copy of the executable, then at the DOS 
+prompt type:
+
+CPPATCH <exe_name>
+
+where <exe_name> is the name of your executable.

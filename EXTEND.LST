@@ -1,0 +1,242 @@
+ACHOICE...........ACHOICE           ACLONE............_ARRAY
+ADIR.............._ADIR             AFILL............._ARRAY
+ALLTRIM...........ALLTRIM           AMPM..............EXAMPLEP
+ASCAN.............ASCAN             ASORT.............ASORT
+BIN2I.............EXAMPLEA          BIN2L.............EXAMPLEA
+BIN2W.............EXAMPLEA          BROWSE............_BROWSE
+CURDIR............EXAMPLEA          DAYS..............EXAMPLEP
+DBEDIT............_DBEDIT           DBF...............EXAMPLEP
+DESCEND...........DESCEND           DIRECTORY.........DIRECTRY
+DISKSPACE.........DISKSPAC          ELAPTIME..........EXAMPLEP
+FKLABEL...........EXAMPLEP          FKMAX.............EXAMPLEP
+GETE..............GETE              GETENV............GETE
+HARDCR............HARDCR            I2BIN.............EXAMPLEA
+ISALPHA...........IS                ISDIGIT...........IS
+ISLOWER...........IS                ISPRINTER.........EXAMPLEA
+ISUPPER...........IS                L2BIN.............EXAMPLEA
+LENNUM............EXAMPLEP          MEMOEDIT..........MEMOEDIT
+MEMOLINE..........MEMOLINE          MEMOREAD..........MEMOREAD
+MEMOTRAN..........MEMOTRAN          MEMOWRIT..........MEMOWRIT
+MLCOUNT...........MLCOUNT           MLCTOPOS..........MLCTOPOS
+MLPOS.............MLPOS             MOD...............EXAMPLEP
+MPOSTOLC..........MLCTOPOS          PAD...............PAD
+PADC..............PADC              PADL..............PADL
+PADR..............PADR              RAT...............RAT
+READKEY...........EXAMPLEP          RIGHT.............RIGHT
+SECS..............EXAMPLEP          SOUNDEX...........EXAMPLEC
+STRTRAN...........STRTRAN           STRZERO...........EXAMPLEP
+STUFF.............EXAMPLEC          TBCOLUMNNE........_TBROWSE
+TBROWSEDB........._TBRDB            TBROWSENEW........_TBROWSE
+TONE..............EXAMPLEA          TSTRING...........EXAMPLEP
+_AScanSub.........ASCAN             _fetchar..........LINELEN
+_linelen..........LINELEN           _pan..............TBROWSE1
+__CBLOCK.........._TBROWSE          __CCARGO.........._TBROWSE
+__CCLASSNA........_TBROWSE          __CCOLORBL........_TBROWSE
+__CCOLSEP........._TBROWSE          __CDEFCOLO........_TBROWSE
+__CFOOTING........_TBROWSE          __CFOOTSEP........_TBROWSE
+__CHEADING........_TBROWSE          __CHEADSEP........_TBROWSE
+__COPYFILE........COPYFILE          __CSETBLOC........_TBROWSE
+__CSETCARG........_TBROWSE          __CSETCOLO........_TBROWSE
+__CSETCOLS........_TBROWSE          __CSETDEFC........_TBROWSE
+__CSETFOOT........_TBROWSE          __CSETFSEP........_TBROWSE
+__CSETHEAD........_TBROWSE          __CSETHSEP........_TBROWSE
+__CSETWIDT........_TBROWSE          __CWIDTH.........._TBROWSE
+__DIR............._DIR              __FRMLOAD........._FRMBACK
+__LABELFOR........_LBLRUN           __LBLLOAD........._LBLBACK
+__REPORTFO........_FRMRUN           __TADDCOLU........_TBROWSE
+__TAUTOLIT........TBROWSE1          __TBBANG..........TBROWSE1
+__TBEND...........TBROWSE1          __TBOTTOM........._TBROWSE
+__TCARGO.........._TBROWSE          __TCLASSNA........_TBROWSE
+__TCOLCOUN........_TBROWSE          __TCOLORRE........TBROWSE1
+__TCOLORTA........_TBROWSE          __TCOLSEP........._TBROWSE
+__TCOLUMN........._TBROWSE          __TCOLWIDT........TBROWSE1
+__TCURSCOL........TBROWSE1          __TCURSROW........TBROWSE1
+__TDEHILIT........TBROWSE1          __TDELCOLU........_TBROWSE
+__TDOWN...........TBROWSE1          __TEBANG..........TBROWSE1
+__TFOOTSEP........_TBROWSE          __TFREEZE.........TBROWSE1
+__TGOBOTTO........TBROWSE1          __TGOTOP..........TBROWSE1
+__THEADSEP........_TBROWSE          __THILITE.........TBROWSE1
+__THOME...........TBROWSE1          __TINSCOLU........_TBROWSE
+__TINVALID........TBROWSE1          __TLEFT...........TBROWSE1
+__TLEFTVIS........TBROWSE1          __TLINEFRE........TBROWSE1
+__TOTBCOLU........TBROWSE0          __TOTBROWS........TBROWSE0
+__TPANEND.........TBROWSE1          __TPANHOME........TBROWSE1
+__TPANLEFT........TBROWSE1          __TPANRIGH........TBROWSE1
+__TPGDN...........TBROWSE1          __TPGUP...........TBROWSE1
+__TRBOTTOM........_TBROWSE          __TREFRESH........TBROWSE1
+__TRIGHT..........TBROWSE1          __TRIGHTVI........TBROWSE1
+__TRLEFT.........._TBROWSE          __TROWCOUN........TBROWSE1
+__TRRIGHT........._TBROWSE          __TRTOP..........._TBROWSE
+__TSETAUTO........TBROWSE1          __TSETBBAN........TBROWSE1
+__TSETBOTT........_TBROWSE          __TSETCARG........_TBROWSE
+__TSETCOLO........_TBROWSE          __TSETCOLS........_TBROWSE
+__TSETCOLU........_TBROWSE          __TSETCONF........TBROWSE1
+__TSETCURC........TBROWSE1          __TSETCURR........TBROWSE1
+__TSETEBAN........TBROWSE1          __TSETFOOT........_TBROWSE
+__TSETFREE........TBROWSE1          __TSETHEAD........_TBROWSE
+__TSETRBOT........_TBROWSE          __TSETRLEF........_TBROWSE
+__TSETRRIG........_TBROWSE          __TSETRTOP........_TBROWSE
+__TSETSKIP........_TBROWSE          __TSETSTAB........TBROWSE1
+__TSETTOP........._TBROWSE          __TSKIP..........._TBROWSE
+__TSTABILI........TBROWSE1          __TSTABLE.........TBROWSE1
+__TTOP............_TBROWSE          __TUP.............TBROWSE1
+__TYPEFILE........TYPEFILE          __xTbrSetup.......TBROWSE0
+
+
+GETE              Offset: 00000010H  Code and data size: a7H
+  GETE              GETENV          
+
+DISKSPAC          Offset: 00000210H  Code and data size: 70H
+  DISKSPACE       
+
+_DIR              Offset: 000003c0H  Code and data size: 44eH
+  __DIR           
+
+COPYFILE          Offset: 00000ba0H  Code and data size: 1caH
+  __COPYFILE      
+
+TYPEFILE          Offset: 00000f30H  Code and data size: 242H
+  __TYPEFILE      
+
+EXAMPLEA          Offset: 00001340H  Code and data size: 495H
+  BIN2I             BIN2L             BIN2W             CURDIR
+  I2BIN             ISPRINTER         L2BIN             TONE
+
+EXAMPLEP          Offset: 00001a00H  Code and data size: 5b7H
+  AMPM              DAYS              DBF               ELAPTIME
+  FKLABEL           FKMAX             LENNUM            MOD
+  READKEY           SECS              STRZERO           TSTRING
+
+_BROWSE           Offset: 000025c0H  Code and data size: ed0H
+  BROWSE          
+
+ALLTRIM           Offset: 00003a60H  Code and data size: e6H
+  ALLTRIM         
+
+RIGHT             Offset: 00003cc0H  Code and data size: 104H
+  RIGHT           
+
+DESCEND           Offset: 00003f30H  Code and data size: 14aH
+  DESCEND         
+
+RAT               Offset: 00004220H  Code and data size: e2H
+  RAT             
+
+PADL              Offset: 00004430H  Code and data size: 165H
+  PADL            
+
+PADR              Offset: 00004740H  Code and data size: 167H
+  PADR            
+
+PADC              Offset: 00004a50H  Code and data size: 167H
+  PADC            
+
+PAD               Offset: 00004d60H  Code and data size: 6H
+  PAD             
+
+IS                Offset: 00004e50H  Code and data size: 19cH
+  ISALPHA           ISDIGIT           ISLOWER           ISUPPER
+
+STRTRAN           Offset: 000051b0H  Code and data size: 392H
+  STRTRAN         
+
+EXAMPLEC          Offset: 00005730H  Code and data size: 3a6H
+  SOUNDEX           STUFF           
+
+HARDCR            Offset: 00005d80H  Code and data size: 8cH
+  HARDCR          
+
+MEMOREAD          Offset: 00005f30H  Code and data size: f1H
+  MEMOREAD        
+
+MEMOWRIT          Offset: 00006190H  Code and data size: aeH
+  MEMOWRIT        
+
+MEMOTRAN          Offset: 000063a0H  Code and data size: 15fH
+  MEMOTRAN        
+
+MEMOLINE          Offset: 00006670H  Code and data size: 2b0H
+  MEMOLINE        
+
+MLCOUNT           Offset: 00006a90H  Code and data size: 156H
+  MLCOUNT         
+
+MLPOS             Offset: 00006d30H  Code and data size: 1c2H
+  MLPOS           
+
+MLCTOPOS          Offset: 00007040H  Code and data size: 4d4H
+  MLCTOPOS          MPOSTOLC        
+
+LINELEN           Offset: 00007760H  Code and data size: 1eaH
+  _fetchar          _linelen        
+
+ASCAN             Offset: 00007ab0H  Code and data size: 172H
+  ASCAN             _AScanSub       
+
+ASORT             Offset: 00007de0H  Code and data size: 3acH
+  ASORT           
+
+_ARRAY            Offset: 000083d0H  Code and data size: 131H
+  ACLONE            AFILL           
+
+_ADIR             Offset: 000087a0H  Code and data size: 27fH
+  ADIR            
+
+DIRECTRY          Offset: 00008cc0H  Code and data size: 47bH
+  DIRECTORY       
+
+MEMOEDIT          Offset: 00009410H  Code and data size: 2ed3H
+  MEMOEDIT        
+
+TBROWSE0          Offset: 0000cec0H  Code and data size: 2041H
+  __TOTBCOLU        __TOTBROWS        __xTbrSetup     
+
+TBROWSE1          Offset: 0000fca0H  Code and data size: 2916H
+  _pan              __TAUTOLIT        __TBBANG          __TBEND
+  __TCOLORRE        __TCOLWIDT        __TCURSCOL        __TCURSROW
+  __TDEHILIT        __TDOWN           __TEBANG          __TFREEZE
+  __TGOBOTTO        __TGOTOP          __THILITE         __THOME
+  __TINVALID        __TLEFT           __TLEFTVIS        __TLINEFRE
+  __TPANEND         __TPANHOME        __TPANLEFT        __TPANRIGH
+  __TPGDN           __TPGUP           __TREFRESH        __TRIGHT
+  __TRIGHTVI        __TROWCOUN        __TSETAUTO        __TSETBBAN
+  __TSETCONF        __TSETCURC        __TSETCURR        __TSETEBAN
+  __TSETFREE        __TSETSTAB        __TSTABILI        __TSTABLE
+  __TUP           
+
+_TBROWSE          Offset: 000132f0H  Code and data size: d27H
+  TBCOLUMNNE        TBROWSENEW        __CBLOCK          __CCARGO
+  __CCLASSNA        __CCOLORBL        __CCOLSEP         __CDEFCOLO
+  __CFOOTING        __CFOOTSEP        __CHEADING        __CHEADSEP
+  __CSETBLOC        __CSETCARG        __CSETCOLO        __CSETCOLS
+  __CSETDEFC        __CSETFOOT        __CSETFSEP        __CSETHEAD
+  __CSETHSEP        __CSETWIDT        __CWIDTH          __TADDCOLU
+  __TBOTTOM         __TCARGO          __TCLASSNA        __TCOLCOUN
+  __TCOLORTA        __TCOLSEP         __TCOLUMN         __TDELCOLU
+  __TFOOTSEP        __THEADSEP        __TINSCOLU        __TRBOTTOM
+  __TRLEFT          __TRRIGHT         __TRTOP           __TSETBOTT
+  __TSETCARG        __TSETCOLO        __TSETCOLS        __TSETCOLU
+  __TSETFOOT        __TSETHEAD        __TSETRBOT        __TSETRLEF
+  __TSETRRIG        __TSETRTOP        __TSETSKIP        __TSETTOP
+  __TSKIP           __TTOP          
+
+_TBRDB            Offset: 00015650H  Code and data size: 1c9H
+  TBROWSEDB       
+
+_DBEDIT           Offset: 00015ad0H  Code and data size: 1096H
+  DBEDIT          
+
+ACHOICE           Offset: 00017010H  Code and data size: 1216H
+  ACHOICE         
+
+_FRMBACK          Offset: 00018880H  Code and data size: b12H
+  __FRMLOAD       
+
+_FRMRUN           Offset: 000197c0H  Code and data size: 13d8H
+  __REPORTFO      
+
+_LBLBACK          Offset: 0001b150H  Code and data size: 333H
+  __LBLLOAD       
+
+_LBLRUN           Offset: 0001b730H  Code and data size: 775H
+  __LABELFOR      

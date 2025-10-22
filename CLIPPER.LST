@@ -1,0 +1,1745 @@
+$i4_8.............ixconv            $i4_ac_hi.........i4math
+$i4_ac_lo.........i4math            $i4_add...........i4math
+$i4_cmp...........ixcomp            $i4_div...........i4math
+$i4_divrev........i4math            $i4_errdiv0.......ccalle
+$i4_errinf........ccalle            $i4_errinvld......ccalle
+$i4_errminf.......ccalle            $i4_errpinf.......ccalle
+$i4_fix...........ixconv            $i4_fixirnd.......ixconv
+$i4_fixrnd........ixconv            $i4_l.............ixconv
+$i4_mul...........i4math            $i4_norm..........i4math
+$i4_q.............ixconv            $i4_result........ifcall
+$i4_round.........i4math            $i4_round_exp.....i4math
+$i4_round_flag....i4math            $i4_s.............ixconv
+$i4_sub...........i4math            $i4_subrev........i4math
+$i4_to_l..........ixconv            $i4_to_lirnd......ixconv
+$i4_to_lrnd.......ixconv            $i4_to_q..........ixconv
+$i4_to_qirnd......ixconv            $i4_to_qrnd.......ixconv
+$i4_to_s..........ixconv            $i4_to_sirnd......ixconv
+$i4_to_srnd.......ixconv            $i4_to_w..........ixconv
+$i4_to_wirnd......ixconv            $i4_to_wrnd.......ixconv
+$i4_w.............ixconv            $i8_4.............ixconv
+$i8_ac_hi.........i8math            $i8_ac_lo.........i8math
+$i8_add...........i8math            $i8_addf..........i8help
+$i8_addfsi........i8help            $i8_arg...........i8help
+$i8_clearac.......i8help            $i8_cmp...........ixcomp
+$i8_c_pwr.........i8powr            $i8_div...........i8math
+$i8_divf..........i8help            $i8_divfsi........i8help
+$i8_divr..........i8help            $i8_divrdi........i8help
+$i8_divrev........i8math            $i8_errdiv0.......ccalle
+$i8_errinf........ccalle            $i8_errinvld......ccalle
+$i8_errminf.......ccalle            $i8_errpinf.......ccalle
+$i8_errstack......ccalle            $i8_even..........i8help
+$i8_exp...........i8tran            $i8_expadjust.....i8tran
+$i8_exphrange.....i8trhlp           $i8_expm1.........i8trhlp
+$i8_expm1reduced..i8trhlp           $i8_exprange......i8trhlp
+$i8_fix...........ixconv            $i8_fixirnd.......ixconv
+$i8_fixrnd........ixconv            $i8_half..........i8help
+$i8_implicit_exp..i8fin             $i8_input.........i8fin
+$i8_input_ws......i8fin             $i8_l.............ixconv
+$i8_lgt...........i8tran            $i8_lnreduce......i8trhlp
+$i8_lnreduceac_hi..i8trhlp          $i8_log...........i8tran
+$i8_log_hi........i8trhlp           $i8_log_lo........i8trhlp
+$i8_movac.........i8help            $i8_movac_arg.....i8help
+$i8_movarg........i8help            $i8_movarg_ac.....i8help
+$i8_movtemp.......i8help            $i8_mul...........i8math
+$i8_mulf..........i8help            $i8_mulfsi........i8help
+$i8_norm..........i8math            $i8_one...........i8help
+$i8_output........i8fout            $i8_overflowrange..i8trhlp
+$i8_pf_pwr........i8powr            $i8_pf_pwr_l......i8powr
+$i8_poly..........i8help            $i8_popac.........i8help
+$i8_poparg........i8help            $i8_popsi.........i8help
+$i8_pshac.........i8help            $i8_psharg........i8help
+$i8_pshsi.........i8help            $i8_pwr...........i8powr
+$i8_pwr_l.........i8powr            $i8_pzz...........i8comm
+$i8_p_q...........i8comm            $i8_q.............ixconv
+$i8_range.........i8trhlp           $i8_reduce........i8comm
+$i8_result........ifcall            $i8_retone........i8trhlp
+$i8_retzero.......i8trhlp           $i8_round.........i8math
+$i8_round_exp.....i8math            $i8_round_flag....i8math
+$i8_s.............ixconv            $i8_sqr...........i8sqr
+$i8_sub...........i8math            $i8_subf..........i8help
+$i8_subfsi........i8help            $i8_subr..........i8help
+$i8_subrdi........i8help            $i8_subrev........i8math
+$i8_temp..........i8help            $i8_tmul..........i8tmul
+$i8_to_l..........ixconv            $i8_to_lirnd......ixconv
+$i8_to_lrnd.......ixconv            $i8_to_q..........ixconv
+$i8_to_qirnd......ixconv            $i8_to_qrnd.......ixconv
+$i8_to_s..........ixconv            $i8_to_sirnd......ixconv
+$i8_to_srnd.......ixconv            $i8_to_w..........ixconv
+$i8_to_wirnd......ixconv            $i8_to_wrnd.......ixconv
+$i8_tpwr10........i8tmul            $i8_two...........i8help
+$i8_w.............ixconv            $i8_z.............i8comm
+$i8_z2p_q.........i8comm            $i8_z3p_q.........i8comm
+$i8_zz............i8comm            ACOPY.............ACOPY
+ADEL..............ADEL              AEVAL.............AEVAL
+AFIELDS..........._AFIELDS          AINS..............AINS
+ALERT.............OUTSTD            ALIAS.............DBCMD1
+ALTD..............EVENT             ARRAY.............om
+ASIZE.............om                ATAIL.............ATAIL
+B$FCMP............ccall             B$FIL2............ccall
+B$FILD............ccall             B$FIS2............ccall
+B$FIST............ccall             B$FUST............ccall
+C50R100...........MAIN              CLIPPER501........MAIN
+DBAPPEND..........DBCMD1            DBCLEARFIL........DBCMD2
+DBCLEARIND........DBCMD0            DBCLEARREL........DBCMD2
+DBCLOSEALL........DBCMD0            DBCLOSEARE........DBCMD0
+DBCOMMIT..........DBCMD1            DBCOMMITAL........DBCMD1
+DBCREATE..........DBCREATE          DBCREATEIN........DBCMD0
+DBDELETE..........DBCMD1            DBEVAL............DBCMD1
+DBFILTER..........DBCMD2            dbgInit...........DBGINIT
+DBGOBOTTOM........DBCMD1            DBGOTO............DBCMD1
+DBGOTOP...........DBCMD1            DBRECALL..........DBCMD1
+DBREINDEX.........DBCMD0            DBRELATION........DBCMD2
+DBRSELECT.........DBCMD2            DBSEEK............DBCMD1
+DBSELECTAR........DBCMD1            DBSETDRIVE........DBCMD0
+DBSETFILTE........DBCMD2            DBSETINDEX........DBCMD0
+DBSETORDER........DBCMD1            DBSETRELAT........DBCMD2
+DBSKIP............DBCMD1            DBSTRUCT..........DBSTRUCT
+DBUNLOCK..........DBCMD1            DBUNLOCKAL........DBCMD1
+DBUSEAREA.........DBCMD0            DEVOUT............TERM
+DEVOUTPICT........PICT              DISPBEGIN.........GT
+DISPBOX...........BOX               DISPEND...........GT
+DISPOUT...........TERM              DOSERROR..........ERRSYS1
+ERRORBLOCK........ERRSYS1           ERRORLEVEL........INITEXIT
+ERRORNEW..........ERRSYS1           ERRORSYS..........ERRORSYS
+FCLOSE............PHILES            FCREATE...........PHILES
+FERASE............PHILES            FERROR............PHILES
+FIELDBLOCK........VBLOCK            FIELDGET..........FGET
+FIELDPOS..........FGET              FIELDPUT..........FGET
+FIELDWBLOC........VBLOCK            FILE..............TXOPEN
+FOPEN.............PHILES            FREAD.............PHILES
+FREADSTR..........PHILES            FRENAME...........PHILES
+FSEEK.............PHILES            FWRITE............PHILES
+GETACTIVE........._GETSYS           GETAPPLYKE........_GETSYS
+GETDOSETKE........_GETSYS           GETNEW............_GETMSG
+GETPOSTVAL........_GETSYS           GETPREVALI........_GETSYS
+GETREADER........._GETSYS           HEADER............LUPDATE
+INDEXEXT..........DBCMD0            INDEXKEY..........DBCMD1
+INDEXORD..........DBCMD1            INSPECTCOL........_DBGINSP
+ISCOLOR...........GX                LASTKEY...........TERM
+LEFT..............OPS               LUPDATE...........LUPDATE
+MAXCOL............MAXROW            MAXROW............MAXROW
+MEMORY............MEMORY            MEMVARBLOC........VBLOCK
+NETERR............ERRSYS1           NEXTKEY...........TERM
+NOSNOW............GX                OpTab.............ccall
+OS................VERSION           OUTERR............OUTSTD
+OUTSTD............OUTSTD            PROCFILE..........TB
+PROCLINE..........TB                PROCNAME..........TB
+QOUT..............TERM              QQOUT.............TERM
+RANGECHECK........_GETSYS           READEXIT.........._GETSYS
+READINSERT........_GETSYS           READMODAL........._GETSYS
+READVAR..........._READVAR          RECSIZE...........LUPDATE
+RESTSCREEN........SAVEREST          SAVESCREEN........SAVEREST
+SCROLL............SCROLL            SET...............SET
+SETBLINK..........COLOR             SETCANCEL.........EVENT
+SETCOLOR..........COLOR             SETCURSOR.........SETCURS
+SETKEY............TERM              SETMODE...........GX
+SETPRC............TERM              SETTYPEAHE........_SETTA
+TRANSFORM.........PICT              UPDATED..........._GETSYS
+USED..............DBCMD1            VERSION...........VERSION
+_Accessor.........macro             _ambigBlock.......macro
+_ARRAYNEW.........om                _BLOCKNEW.........om
+_BYTESNEW.........om                _BYTESNEW2........om
+_ceil.............flrceil           _CoerceDnums......PLANKTON
+_CoerceNums.......PLANKTON          _CParse...........COLOR
+_CSCANCHECK.......om                _DBFINIT..........DBF0
+_DbgEntry.........PLANKTON          _DbgExit..........PLANKTON
+_dinit_init.......DYNA              _DisplayTheGET....GETS1
+_DLMINIT..........DLM0              _dmod_count.......DYNA
+_dmod_table.......DYNA              _dostuff..........macro
+_DSNormal.........VM                _D_red............macro
+_environ..........crt0dat           _errno............crt0dat
+_ErrorBuild.......PLANKTON          _ErrorCycle.......PLANKTON
+_exit.............crt0dat           _exp..............ctran
+_floor............flrceil           _fmod.............fmod
+_free.............CMEM              _HUGE.............huge
+_H_symbol.........macro             _log..............ctran
+_log10............ctran             _macro_error......macro
+_main.............MAIN              _malloc...........CMEM
+_matherr..........DVA               _Merge............SORTOF
+_Now..............TERM              _N_start..........macro
+_N_tran...........macro             _OSTRDUP..........om
+_OverlayLevel.....VM                _OverlayLine......VM
+_OverlayTop.......VM                _pow..............ctran
+_Preserve1........VM                _Preserve2........VM
+_P_length.........macro             _ReceiverHandle...VM
+_rez_alias........macro             _R_prod...........macro
+_R_start..........macro             _R_symb...........macro
+_SDFINIT..........SDF0              _sdwrite..........DLM1
+_sParse...........COLOR             _sqrt.............csqrt
+_stccpy...........ASUPPORT          _stpblk...........ASUPPORT
+_stpchr...........ASUPPORT          _strcat...........ASUPPORT
+_strcpy...........ASUPPORT          _strlen...........ASUPPORT
+_strncpy..........ASUPPORT          _stuff............macro
+_SwapLowEventId...VM                _term.............MAIN
+_T_start..........macro             _T_tran...........macro
+_VALL.............VALL              _VARRAY...........om
+_VARRAYLEN........om                _VARRAYX..........om
+_VDB..............VDB               _VDBF.............DBFDYN
+_VDBG.............VDBG              _VDELIM...........DELIMDYN
+_VGETSYS..........GETS2             _VMACRO...........VMACRO
+_VOPS.............VOPS              _VPICT............VPICT
+_VSDF.............SDFDYN            _VSTR.............om
+_VSTR2............om                _VSTRCOLD.........om
+_VSTRLOCK.........om                _VSTRUNLOCK.......om
+_VSTRX............om                _VTERM............VTERM
+_weed_digestr.....SYMSYS            __0ABS............PLANKTON
+__0AND............PLANKTON          __0ARRAYAT........PLANKTON
+__0ARRAYATI.......PLANKTON          __0ARRAYPUT.......PLANKTON
+__0ARRAYPUTI......PLANKTON          __0BEGIN_SEQ......PLANKTON
+__0BREAK..........PLANKTON          __0CALL...........PLANKTON
+__0DEC............PLANKTON          __0DIVIDE.........PLANKTON
+__0DO.............PLANKTON          __0DOOP...........PLANKTON
+__0EEQ............PLANKTON          __0ENDPROC........PLANKTON
+__0END_SEQ........PLANKTON          __0EQ.............PLANKTON
+__0ERR............PLANKTON          __0EVENTS.........PLANKTON
+__0FALSE..........PLANKTON          __0FRAME..........PLANKTON
+__0FUNC...........PLANKTON          __0GE.............PLANKTON
+__0GT.............PLANKTON          __0INC............PLANKTON
+__0JDBG...........PLANKTON          __0JF.............PLANKTON
+__0JFPT...........PLANKTON          __0JISW...........PLANKTON
+__0JMP............PLANKTON          __0JNEI...........PLANKTON
+__0JT.............PLANKTON          __0JTPF...........PLANKTON
+__0LE.............PLANKTON          __0LINE...........PLANKTON
+__0LT.............PLANKTON          __0MAKEA..........PLANKTON
+__0MAKELA.........PLANKTON          __0MINUS..........PLANKTON
+__0MPOPF..........PLANKTON          __0MPOPM..........PLANKTON
+__0MPOPQF.........PLANKTON          __0MPUSHA.........PLANKTON
+__0MPUSHF.........PLANKTON          __0MPUSHM.........PLANKTON
+__0MPUSHMR........PLANKTON          __0MPUSHP.........PLANKTON
+__0MPUSHQF........PLANKTON          __0MPUSHV.........PLANKTON
+__0MSYMBOL........PLANKTON          __0MSYMF..........PLANKTON
+__0MULT...........PLANKTON          __0NE.............PLANKTON
+__0NEGATE.........PLANKTON          __0NOP............PLANKTON
+__0NOT............PLANKTON          __0NULL...........PLANKTON
+__0ONE1...........PLANKTON          __0OR.............PLANKTON
+__0PARAMS.........PLANKTON          __0PCOUNT.........PLANKTON
+__0PLUS...........PLANKTON          __0POP............PLANKTON
+__0POPF...........PLANKTON          __0POPFL..........PLANKTON
+__0POPL...........PLANKTON          __0POPM...........PLANKTON
+__0POPQF..........PLANKTON          __0POPS...........PLANKTON
+__0PRIVATES.......PLANKTON          __0PUBLICS........PLANKTON
+__0PUSHA..........PLANKTON          __0PUSHBL.........PLANKTON
+__0PUSHC..........PLANKTON          __0PUSHF..........PLANKTON
+__0PUSHFL.........PLANKTON          __0PUSHFLR........PLANKTON
+__0PUSHI..........PLANKTON          __0PUSHL..........PLANKTON
+__0PUSHLR.........PLANKTON          __0PUSHM..........PLANKTON
+__0PUSHMR.........PLANKTON          __0PUSHN..........PLANKTON
+__0PUSHP..........PLANKTON          __0PUSHQF.........PLANKTON
+__0PUSHRV.........PLANKTON          __0PUSHS..........PLANKTON
+__0PUSHSR.........PLANKTON          __0PUSHV..........PLANKTON
+__0PUSHW..........PLANKTON          __0QSELF..........PLANKTON
+__0SAVE_RET.......PLANKTON          __0SEND...........PLANKTON
+__0SFRAME.........PLANKTON          __0SINIT..........PLANKTON
+__0SYMBOL.........PLANKTON          __0SYMF...........PLANKTON
+__0TRUE...........PLANKTON          __0UNDEF..........PLANKTON
+__0XBLOCK.........PLANKTON          __0ZER0...........PLANKTON
+__0ZZBLOCK........PLANKTON          __AADD............om
+__abrkp...........crt0              __abrktb..........crt0
+__abrktbe.........crt0              __ACCEPT..........ACCEPT
+__ACCEPTST........ACCEPT            __acfinfo.........crt0dat
+__acrtmsg.........crt0msg           __acrtused........crt0
+__actcount........STACK             __actinfo.........STACK
+__adbgmsg.........crt0msg           __aexit_rtn.......crt0
+__aFahdiff........afhdiff           __afail...........ERRSYS1
+__aFFaldiv........affaldiv          __aFFalmul........affalmul
+__aFFaulmul.......affalmul          __aFldiv..........afldiv
+__aFlmul..........aflmul            __aFlrem..........aflrem
+__aFlshl..........aflshl            __aFlshr..........aflshr
+__aFNaldiv........afnaldiv          __aFNalmul........afnalmul
+__aFNaulmul.......afnalmul          __aFuldiv.........afuldiv
+__aFulmul.........aflmul            __aFulrem.........afulrem
+__ahdiff..........hdiff             __AHINCR..........diffhlp
+__AHSHIFT.........diffhlp           __aintdiv.........crt0dat
+__aireg...........APPINIT           __alertP..........OUTSTD
+__AllocF..........ALLOC             __amsg_exit.......crt0
+__APPINIT........._APPINI           __appMain.........APPINIT
+__ASC.............OPS               __asizds..........crt0
+__asmcall.........ASUPPORT          __astart..........crt0
+__AT..............OPS               __ATCLEAR.........OLDCLEAR
+__aton............DVA               __atopsp..........crt0
+__ATPROMPT........_ATPROMP          __awk.............SQUAWK
+__AXPRIN..........DBCMD1            __AXPROUT.........DBCMD1
+__bcmp............ASUPPORT          __bcopy...........ASUPPORT
+__bcopyf..........ASUPPORT          __bmacro..........XMACRO
+__bmove...........ASUPPORT          __BNAMES..........DBGAPI
+__BOF.............DBCMD1            __BOX.............OLDBOX
+__BOXD............OLDBOX            __BOXS............OLDBOX
+__break_cycle.....EVENT             __bscan...........ASUPPORT
+__bset............ASUPPORT          __cAt.............om
+__cAtAt...........om                __cAtPut..........om
+__cAtPutStr.......om                __cBecome.........om
+__cCopy...........om                __CDOW............OPS
+__cEval0..........STACK             __cEval1..........STACK
+__cfltcvt.........DVDUMMY           __cfltcvt_tab.....DVDUMMY
+__cftoe...........DVDUMMY           __cftof...........DVDUMMY
+__cftog...........DVDUMMY           __child...........crt0dat
+__chk_sym.........SYMSYS            __CHR.............OPS
+__ch_type.........nation            __cinit...........crt0dat
+__cintDIV.........crt0              __CLASSADD........SEND
+__CLASSINS........SEND              __CLASSNAM........SEND
+__CLASSNEW........SEND              __CLASSSEL........SEND
+__CLEAR...........OLDCLEAR          __CMONTH..........OPS
+__COL.............TERM              __COLOR...........COLOR
+__ColorCount......COLOR             __Colors..........COLOR
+__couterr.........OUTSTD            __coutstd.........OUTSTD
+__cQOut...........TERM              __CreateErrorDict..ERRSYS0
+__cResize.........om                __cropzeros.......DVDUMMY
+__ctermsub........crt0dat           __CTOD............OPS
+__ctrandisp1......cdisp             __ctrandisp2......cdisp
+__CycleF..........ALLOC             __dAlphaToDateDBF..DATE
+__dAlphaToDateFmt..DATE             __DATE............OPS
+__DateTemplate....PICT              __DAY.............OPS
+__day_name........nation            __DBAPP..........._DBCOPY
+__DBAPPDEL........_DBDELIM          __DBAPPEND........DBNUBS
+__DBAPPSDF........_DBSDF            __DBARRANG........DBCMD4
+__DBCLEARI........DBNUBS            __DBCLEARR........DBNUBS
+__DBCLOSE.........DBNUBS            __DBCLOSEA........DBNUBS
+__dbcmdhook.......DBCMDINA          __dbcmdSLR........DBCMD0
+__DBCOMMIT........DBNUBS            __DBCOMMITA.......DBNUBS
+__DBCONTIN........_DBLOCAT          __DBCOPY.........._DBCOPY
+__DBCOPYDE........_DBDELIM          __DBCOPYSD........_DBSDF
+__DBCOPYST........_DBSTRUX          __DBCOPYXS........_DBSTRUX
+__DBCREATE........_DBSTRUX          __DBCREATI........DBNUBS
+__DBDELETE........DBNUBS            __dbfAddField.....DBF1
+__dbfAppend.......DBF1              __dbfBof..........DBF1
+__dbfChildEnd.....DBF1              __dbfChildStart...DBF1
+__dbfChildSync....DBF1              __dbfClose........DBF1
+__dbfCreate.......DBF1              __dbfDelete.......DBF1
+__dbfDeleted......DBF1              __dbfEof..........DBF1
+__dbfFLock........DBF1              __dbfFlush........DBF1
+__dbfForceRel.....DBF1              __dbfFound........DBF1
+__DBFGETFUNCTABLE..DBF0             __dbfGetValue.....DBF1
+__dbfGetVarLen....DBF1              __dbfGoBottom.....DBF1
+__dbfGoCold.......DBF1              __dbfGoHot........DBF1
+__dbfGoto.........DBF1              __dbfGoTop........DBF1
+__dbfHeaderSize...DBF1              __dbFieldIndex....DBCMD3
+__dbfInfo.........DBF1              __DBFLIST........._DBFLIST
+__dbfLupdate......DBF1              __dbfNew..........DBF1
+__dbfOpen.........DBF1              __dbfPack.........DBF1
+__dbfPlaceRec.....DBF1              __dbfPlaceRecP....DBF0
+__dbfPutRec.......DBF1              __dbfPutValue.....DBF1
+__dbfRecall.......DBF1              __dbfReccount.....DBF1
+__dbfRecno........DBF1              __dbfRecSize......DBF1
+__dbfRLock........DBF1              __dbfSetFieldExtent..DBF1
+__dbfSetFilter....DBF1              __dbfSkip.........DBF1
+__dbfSkipRaw......DBF1              __dbfSort.........DBF1
+__dbfStructSize...DBF1              __dbfSuper........DBF1
+__dbfSysName......DBF1              __dbfTrans........DBF1
+__dbfTransRec.....DBF1              __dbfUnlock.......DBF1
+__dbfZap..........DBF1              __dbgAbort........DBGAPI
+__dbgActCount.....DBGAPI            __dbgActInfo......DBGAPI
+__dbgAssign.......DBGAPI            __DBGCLR.........._DBGMENU
+__DBGCMD.........._DBGMENU          __DBGCMDS........._DBGMENU
+__dbgcomm.........PLANKTON          __DBGCPICK........_DBGMENU
+__DBGCTEXT........_DBGMENU          __DBGDELP........._DBGINSP
+__dbgDispA........DBGAPI            __DBGDOS.........._DBGMENU
+__DBGERROR........_DBGINSP          __dbGetFuncTable..DBCMD0
+__DBGFILE........._DBGINSP          __dbgGetCommArea..DBGAPI
+__DBGHELP........._DBGHELP          __dbgina..........DBGINIT
+__DBGINSP........._DBGINSP          __DBGLN..........._DBGINSP
+__DBGLOOK........._DBGINSP          __dbgmacro........macro
+__DBGMBAR........._DBGMENU          __DBGMENU........._DBGMENU
+__DBGMKEY........._DBGMENU          __DBGOBOTT........DBNUBS
+__DBGOTO..........DBNUBS            __DBGOTOP.........DBNUBS
+__DBGPATH........._DBGINSP          __DBGPATHS........_DBGINSP
+__DBGRESTS........_DBGMENU          __DBGSAVES........_DBGMENU
+__DBGSCLR........._DBGMENU          __DBGSET.........._DBGMENU
+__DBGSETS........._DBGINSP          __DBGSS..........._DBGINSP
+__DBGSTATE........_DBGMENU          __DBGSTEP........._DBGINSP
+__dbgStrToVal.....DBGAPI            __DBGTABW........._DBGINSP
+__DBGTERMA........_DBGINSP          __dbgtermx........TERM
+__DBGTEXT........._DBGMENU          __DBGTP..........._DBGINSP
+__dbgValToStr.....DBGAPI            __dbgValType......DBGAPI
+__dbgVarInfo......DBGAPI            __DBGWFILE........_DBGINSP
+__DBGWP..........._DBGINSP          __DBJOIN.........._DBJOIN
+__DBLIST.........._DBLIST           __DBLOCATE........_DBLOCAT
+__DBOPENSD........DBCREATE          __DBPACK..........DBCMD1
+__DBRECALL........DBNUBS            __DBREINDE........DBNUBS
+__DBSEEK..........DBNUBS            __DBSELECT........DBNUBS
+__DBSETFIL........DBNUBS            __DBSETFOU........DBCMD5
+__DBSETIND........DBNUBS            __DBSETLOC........DBCMD5
+__DBSETORD........DBNUBS            __DBSETREL........DBNUBS
+__DBSKIP..........DBNUBS            __DBSORT.........._DBSORT
+__DBTOTAL........._DBTOTAL          __DBTRANS.........DBCMD3
+__DBTRANSR........DBCMD3            __DBUNLALL........DBNUBS
+__DBUNLOCK........DBNUBS            __DBUPDATE........_DBUPDAT
+__DBUSE...........DBNUBS            __DBZAP...........DBCMD1
+__dcvt............ccall             __dcvtdisi........ifcall
+__dcvtst0.........ifcall            __dcvtst0a........ifcall
+__dDateToAlphaDBF..DATE             __dDateToAlphaFmt..DATE
+__dDateToDMYD.....DATE              __dDMYToDate......DATE
+__ddo.............PLANKTON          __DELETED.........DBCMD1
+__DEVPOS..........TERM              __DiskioDrop......VM
+__diskiohook......DIOINA            __diskioSLR.......DISKIO
+__dlmAddField.....DLM1              __dlmAppend.......DLM1
+__dlmClose........DLM1              __dlmCreate.......DLM1
+__dlmDelete.......DLM1              __dlmDeleted......DLM1
+__dlmEof..........DLM1              __DLMGETFUNCTABLE..DLM0
+__dlmGetValue.....DLM1              __dlmGoTop........DLM1
+__dlmNew..........DLM1              __dlmOpen.........DLM1
+__dlmPutValue.....DLM1              __dlmSetDelim.....DLM1
+__dlmSetFieldExtent..DLM1           __dlmSkip.........DLM1
+__dlmStructSize...DLM1              __dlmSuper........DLM1
+__dlmSysName......DLM1              __dmovtmpesbx.....ifcall
+__dmovtmpessi.....ifcall            __DOJOINLI........JOINLIST
+__doserrno........crt0dat           __dosfunc.........ASUPPORT
+__dosvermajor.....crt0dat           __dosverminor.....crt0dat
+__DOW.............OPS               __DPLANKTON.......PLANKTON
+__DropGrip........STACK             __dSetEpoch.......DATE
+__dSetFmt.........DATE              __dspace..........FILESYS
+__dSysDate........DATE              __DTOC............OPS
+__DTOS............OPS               __dvabs...........DVC
+__dvadd...........DVA               __dvdec...........DVC
+__dvdiv...........DVA               __dveq............DVC
+__dveqz...........DVC               __dvexp...........DVC
+__dvfma...........DVA               __dvfmi...........DVA
+__dvfml...........DVA               __dvfmq...........DVA
+__dvge............DVC               __dvgt............DVC
+__dvinc...........DVC               __dvinit..........DVA
+__dvint...........DVC               __dvle............DVC
+__dvlog...........DVC               __dvlt............DVC
+__dvltz...........DVC               __dvmod...........DVC
+__dvmul...........DVA               __dvne............DVC
+__dvneg...........DVC               __dvpow...........DVC
+__dvrnd...........DVC               __dvsqr...........DVC
+__dvsub...........DVA               __dvtoi...........DVA
+__dvtol...........DVA               __dvtoq...........DVA
+__DynBadNews......PLANKTON          __dynFreeModule...DYNC
+__dynGetNamedAddr..DYNC             __dynGetOrdAddr...DYNC
+__dynina..........DYNINA            __dynini..........DYNC
+__dynInit.........DYNC              __dynLoadModule...DYNC
+__dynxhook........DYNXINA           __dynxSLR.........DYNX
+__dynx_read.......DYNX              __dyn_fname.......DYNAMIC
+__dyn_getnbrpages..DYNAMIC          __dyn_getpage.....DYNAMIC
+__dyn_getpp.......PLANKTON          __dyn_init........DYNAMIC
+__dyn_release.....DYNAMIC           __dyn_used........DYNX
+__eaddd...........ccall             __eadds...........ccall
+__eArg............ERRSYS1           __eCancel.........ERRSYS1
+__ECANDEFA........ERRSYS1           __ECANRETR........ERRSYS1
+__ECANSUBS........ERRSYS1           __ECARGO..........ERRSYS1
+__ECLASSNA........ERRSYS1           __EDESCRIP........ERRSYS1
+__edivd...........ccall             __edivdr..........ccall
+__edivs...........ccall             __edivsr..........ccall
+__eError..........ERRSYS1           __eErrorp.........ERRSYS1
+__eextent.........STACK             __efault..........VM
+__EFILENAM........ERRSYS1           __EGENCODE........ERRSYS1
+__EJECT...........TERM              __eldd............ccall
+__eldl............ccall             __elds............ccall
+__eldw............ccall             __EMPTY...........OPS
+__emuld...........ccall             __emuls...........ccall
+__END_SEQ.........SEQ               __eNoAlias........ERRSYS1
+__eNoFunc.........ERRSYS1           __eNoMethod.......ERRSYS1
+__eNoVar..........ERRSYS1           __EOF.............DBCMD1
+__eOp.............ERRSYS1           __EOPERATI........ERRSYS1
+__EOSCODE.........ERRSYS1           __EPARAMS.........ERRSYS1
+__ePStack.........ERRSYS1           __eRegNFHandler...ERRSYS1
+__errmsg..........OUTSTD            __errmsgn.........OUTSTD
+__errordesc.......nation            __ErrorDict.......ERRSYS1
+__ESETCAND........ERRSYS1           __ESETCANR........ERRSYS1
+__ESETCANS........ERRSYS1           __ESETCARG........ERRSYS1
+__ESETDESC........ERRSYS1           __eSetDosError....ERRSYS1
+__ESETFILE........ERRSYS1           __ESETGENC........ERRSYS1
+__eSetNetErr......ERRSYS1           __ESETOPER........ERRSYS1
+__ESETOSCO........ERRSYS1           __ESETPARA........ERRSYS1
+__ESETSEVE........ERRSYS1           __ESETSUBC........ERRSYS1
+__ESETSUBS........ERRSYS1           __ESETTRIE........ERRSYS1
+__ESEVERIT........ERRSYS1           __estat...........STACK
+__estatlow........STACK             __estd............ccall
+__estdp...........ccall             __ests............ccall
+__estsp...........ccall             __ESUBCODE........ERRSYS1
+__esubd...........ccall             __esubdr..........ccall
+__esubs...........ccall             __esubsr..........ccall
+__ESUBSYST........ERRSYS1           __ETRIES..........ERRSYS1
+__eval............STACK             __evalhigh........STACK
+__evBreakEnable...EVENT             __evDeregReceiver..EVENT
+__eveEntry........EVE               __event_init......EVENT
+__evKbdEntry......EVENT             __evLow...........EVE
+__evModalRead.....EVENT             __evPost..........EVENT
+__evPostId........EVENT             __evPostStruct....EVENT
+__evRegReceiverFunc..EVENT          __evRegType.......EVENT
+__evScrollPause...EVENT             __evSend..........EVENT
+__evSendId........EVENT             __evSendStruct....EVENT
+__evStrobe........EVENT             __evTranslate.....EVENT
+__exactcmp........EXACTCMP          __exit............crt0dat
+__exmback.........EXTEND            __exmgrab.........EXTEND
+__EXPON...........OPS               __e_avail.........LIM32
+__e_move..........LIM32             __e_preserve......LIM32
+__e_restore.......LIM32             __e_xchg..........LIM32
+__fabs............ccall             __fac.............crt0dat
+__fadd............ccall             __faddd...........ccall
+__fadds...........ccall             __fassign.........DVDUMMY
+__fbase...........STACK             __fcheck..........FIELD
+__fchs............ccall             __fcmp............ccall
+__fcompp..........ccall             __FCOUNT..........DBCMD1
+__fcsp............ccalle            __fctmp...........ifcall
+__fctopst.........ifcall            __fdiv............ccall
+__fdivd...........ccall             __fdivdr..........ccall
+__fdivr...........ccall             __fdivs...........ccall
+__fdivsr..........ccall             __fdup............ccall
+__ffree...........CMEM              __FF_MSGBANNER....crt0msg
+__FIELDNAME.......DBCMD1            __fixlen..........STACK
+__fldd............ccall             __fldl............ccall
+__flds............ccall             __fldt............ccall
+__fldw............ccall             __fldz............ccall
+__FLEDIT.........._FLEDIT           __FLOCK...........DBCMD1
+__fltin...........cfin              __fltinf..........cfin
+__fltout..........cfout             __fltused.........fltuseda
+__fmalloc.........CMEM              __fmul............ccall
+__fmuld...........ccall             __fmuls...........ccall
+__forcdecpt.......DVDUMMY           __FOUND...........DBCMD1
+__fpinit..........crt0dat           __fpmath..........ifcall
+__fpsigadr........ifcall            __fpsignal........ccalle
+__fptrap..........crt0fp            __FreeF...........ALLOC
+__FSegs...........ALLOC             __FSELECT0........DBCMD1
+__FSELECT1........DBCMD1            __fstd............ccall
+__fstdp...........ccall             __fsts............ccall
+__fstsp...........ccall             __fstt............ccall
+__fsttp...........ccall             __fsub............ccall
+__fsubd...........ccall             __fsubdr..........ccall
+__fsubr...........ccall             __fsubs...........ccall
+__fsubsr..........ccall             __ftol............ccall
+__ftst............ccall             __fxch............ccall
+__fxchq...........ccall             __fzzcount........STACK
+__f_first.........FILESYS           __f_next..........FILESYS
+__GET.............GETS1             __GETA............GETS1
+__GETASSIG........GETS2             __GETBACKS........GETS2
+__GETBADDA........_GETMSG           __GETBLOCK........_GETMSG
+__GETBUFFE........_GETMSG           __GETCARGO........_GETMSG
+__GETCDISP........GETS1             __GETCHANG........GETS2
+__GETCLASS........_GETMSG           __GETCLEAR........GETS2
+__GETCOL..........GETS1             __GETCOLOR........GETS1
+__GETDECPO........GETS2             __GETDELET........GETS2
+__GetDict.........GETS0             __GETDISPL........GETS2
+__GETDWLEF........_GETMSG           __GETEND..........GETS2
+__getenv..........GETENV            __GETEXITS........_GETMSG
+__GetGrip.........STACK             __GETHASFO........_GETMSG
+__GETHOME.........GETS2             __GETINSER........GETS2
+__GETKILLF........GETS2             __GETLEFT.........GETS2
+__GETMINUS........GETS2             __GETNAME........._GETMSG
+__GETORIGI........_GETMSG           __GETOVERS........GETS2
+__getpfba.........LIM32             __GETPICTU........_GETMSG
+__GETPOS..........GETS2             __GETPOSTB........_GETMSG
+__GETPREBL........_GETMSG           __GETREADE........_GETMSG
+__GETREFOR........GETS2             __GETREJEC........GETS2
+__GETRESET........GETS2             __GETRIGHT........GETS2
+__GETRITED........GETS2             __GETROW..........GETS1
+__GETSETBL........_GETMSG           __GETSETBU........_GETMSG
+__GETSETCA........_GETMSG           __GETSETCH........GETS2
+__GETSETCL........GETS2             __GETSETCO........GETS1
+__GETSETCS........GETS1             __GETSETEX........_GETMSG
+__GETSETFO........GETS2             __GETSETMI........GETS2
+__GETSETNA........_GETMSG           __GETSETPB........_GETMSG
+__GETSETPI........_GETMSG           __GETSETPO........GETS2
+__GETSETPR........_GETMSG           __GETSETRE........_GETMSG
+__GETSETRO........GETS1             __GetSetup........GETS0
+__GETSUBX........._GETMSG           __GETTODEC........_GETMSG
+__GETTYPE.........GETS2             __GETTYPEO........GETS2
+__GETUNDO........._GETMSG           __GETUNTRA........GETS2
+__GETUPDAT........GETS2             __GETVARGE........GETS1
+__GETVARPU........GETS1             __GETWORDD........GETS2
+__GETWORDL........GETS2             __GETWORDR........GETS2
+__get_sym.........SYMSYS            __gtBeginWrite....GT
+__gtBox...........GT                __gtBoxD..........GT
+__gtBoxS..........GT                __gtEndWrite......GT
+__gtFlushCursor...GT                __gtGetColor......GT
+__gtGetCursor.....GT                __gtGetPos........GT
+__gthook..........GTINA             __gtIsColor.......GT
+__gtMaxCol........GT                __gtMaxRow........GT
+__gtModalRead.....GT                __gtPostExt.......GT
+__gtPreExt........GT                __gtRectSize......GT
+__gtRepChar.......GT                __gtRest..........GT
+__gtSave..........GT                __gtScrDim........GT
+__gtScroll........GT                __gtSetBlink......GT
+__gtSetBorder.....GT                __gtSetColor......GT
+__gtSetCursor.....GT                __gtSetMode.......GT
+__gtSetPos........GT                __gtSetSnowFlag...GT
+__gtSLR...........GT                __gtWApp..........GT
+__gtWCreate.......GT                __gtWCurrent......GT
+__gtWDestroy......GT                __gtWFlash........GT
+__gtWPos..........GT                __gtWrite.........GT
+__gtWriteAt.......GT                __gtWriteCon......GT
+__gtWVis..........GT                __horror..........FILESYS
+__iarrayat........om                __iarrayc2........om
+__iarrayput.......om                __ibeginseq.......SEQ
+__ibEvalTran......STACK             __ibPushTran......STACK
+__ibreakcont......SEQ               __icall...........CALL
+__iendseq.........SEQ               __ierror..........ERRSYS1
+__igetm...........STACK             __imakea..........om
+__imakela.........om                __imvclean........STACK
+__imvwipe.........STACK             __INKEY0..........TERM
+__INKEY1..........TERM              __INPUT..........._INPUT
+__instd_..........INSTD             __INSTR...........OPS
+__INT.............OPS               __intno...........crt0dat
+__iparams.........STACK             __ipopf...........FIELD
+__ipopm...........STACK             __ipopqf..........FIELD
+__iprivates.......STACK             __ipublics........STACK
+__ipushblock......STACK             __ipushf..........FIELD
+__ipushflr........STACK             __ipushlr.........STACK
+__ipushm..........STACK             __ipushmr.........STACK
+__ipushqf.........FIELD             __ipushsr.........STACK
+__ipushv..........FIELD             __isaveret........STACK
+__isendp..........SEND              __isframe.........STACK
+__isinit..........STACK             __ixblock.........STACK
+__izzact..........STACK             __izzblock........STACK
+__JOINLIST........JOINLIST          __KEYBOARD........TERM
+__KILLREAD........_GETSYS           __kmapClear.......KMAP
+__kmapScan........KMAP              __kmapSet.........KMAP
+__LASTREC.........DBCMD1            __lbase...........STACK
+__lcopy...........ASUPPORT          __LEFT............OPS
+__LEN.............OPS               __lex_............macro
+__line_num........STACK             __LNAMES..........DBGAPI
+__lntoa...........DVA               __locase..........nation
+__LOCK............DBCMD1            __LOGQ............OPS
+__LoneSegs........ALLOC             __LOWER...........OPS
+__lparam..........STACK             __ltable..........VNONE
+__LTRIM...........OPS               __macroina........MACROINA
+__macrop..........XMACRO            __mac_immed.......macro
+__mappage.........LIM32             __matherr_flag....huge
+__MAX.............OPS               __mbp.............STACK
+__MCLEAR..........MRELEASE          __mcount..........STACK
+__mdAdd...........SEND              __mdAssociate.....SEND
+__mdCreate........SEND              __memSubAlloc.....SUBAL
+__memSubAllocFirst..SUBAL           __memSubAvail.....SUBAL
+__memSubCheck.....SUBAL             __memSubEmpty.....SUBAL
+__memSubExtent....SUBAL             __memSubFree......SUBAL
+__memSubInfo......SUBAL             __memSubInit......SUBAL
+__memSubMax.......SUBAL             __memSubNext......SUBAL
+__memSubReinit....SUBAL             __mem_exit........VM
+__mem_init........VM                __mem_init2.......VM
+__mem_resume......VM                __mem_suspend.....VM
+__MENUTO.........._ATPROMP          __MIN.............OPS
+__mlink...........STACK             __modal_key.......TERM
+__MODULUS.........OPS               __MONTH...........OPS
+__month_name......nation            __MRELEASE........MRELEASE
+__MRESTORE........MSAVE             __MSAVE...........MSAVE
+__MSCONFLICT1.....DVDUMMY           __mstack..........STACK
+__mtop............STACK             __MXRELEAS........MRELEASE
+__myalloc.........stdalloc          __nascii..........nation
+__nbuff...........TERM              __ncopylc.........nation
+__ncopyuc.........nation            __ndbcs...........nation
+__neterr..........ERRSYS1           __next_sym........SYMSYS
+__nfile...........crt0dat           __nfree...........CMEM
+__nget............nation            __nLexId..........nation
+__nmalloc.........CMEM              __NMSG_TEXT.......nmsghdr
+__NMSG_WRITE......nmsghdr           __nnexti..........nation
+__NoCode..........PLANKTON          __node_search.....nation
+__NONOALER........OUTSTD            __no_snow.........GX
+__nprevi..........nation            __nput............nation
+__nScanId.........nation            __ntoa............DVA
+__ntrimlen........nation            __nullcheck.......chksum
+__nversion........nation            __oBounds.........om
+__oCopy...........om                __oEstimate.......om
+__oGen............om                __oGen0...........om
+__oGen1...........om                __om_init.........om
+__openpid.........LIM32             __opf.............om
+__opx.............om                __osAlloc.........OSMEM
+__osAllocDefSeg...OSMEM             __osAvail.........OSMEM
+__oScavengeAll....om                __osdate..........OSDATE
+__OSegs...........VM                __oserr...........crt0dat
+__osfile..........crt0dat           __osmajor.........crt0dat
+__osminor.........crt0dat           __osmode..........crt0dat
+__osSize..........OSMEM             __osStackBase.....OSME
+__ostime..........OSDATE            __osversion.......crt0dat
+__outini..........OUTSTD            __ovlflag.........crt0dat
+__ovlvec..........crt0dat           __page_append.....DISKIO
+__page_error......DISKIO            __page_flush......DISKIO
+__page_got........DISKIO            __page_read.......DISKIO
+__page_readlock...DISKIO            __page_unlock.....DISKIO
+__page_update.....DISKIO            __page_write......DISKIO
+__param...........STACK             __parc............EXTEND
+__parclen.........EXTEND            __parcpeek........EXTEND
+__parcsiz.........EXTEND            __pards...........EXTEND
+__parinfa.........EXTEND            __parinfo.........EXTEND
+__parl............EXTEND            __parnd...........EXTEND
+__parni...........EXTEND            __parnl...........EXTEND
+__ParseAts........PICT              __parse_..........MPAR
+__PCOL............TERM              __pcount..........STACK
+__pflock..........PLANKTON          __pfversion.......PLANKTON
+__pgmptr..........crt0dat           __PictLiteral.....PICT
+__pid_cls.........LIM32             __PLANKTON........PLANKTON
+__plank_init......PLANKTON          __positive........DVDUMMY
+__postExtP........OUTSTD            __preExtP.........OUTSTD
+__PROW............TERM              __psp.............crt0dat
+__pspadr..........crt0dat           __ptop............STACK
+__pull1...........STACK             __pull2...........STACK
+__pulln...........STACK             __putc............STACK
+__putcl...........STACK             __putl............STACK
+__putln...........STACK             __putq............STACK
+__putsym..........STACK             __QEXP............OPS
+__QQPUB...........STACK             __QSQRT...........OPS
+__QUIT............INITEXIT          __RECNO...........DBCMD1
+__REPLICATE.......OPS               __ret.............EXTEND
+__reta............EXTEND            __retc............STACK
+__retclen.........EXTEND            __retds...........EXTEND
+__retl............STACK             __retnd...........EXTEND
+__retni...........EXTEND            __retnl...........EXTEND
+__retq............STACK             __ROUND...........OPS
+__ROW.............TERM              __RUN.............RUN
+__saddd...........ccall             __sadds...........ccall
+__salt............ERRSYS1           __salty_dyn.......ERRSYS1
+__sbase...........STACK             __scann...........nation
+__scanw...........nation            __scan_filename...TXOPEN
+__sdfAddField.....SDF1              __sdfAppend.......SDF1
+__sdfClose........SDF1              __sdfCreate.......SDF1
+__sdfDelete.......SDF1              __sdfDeleted......SDF1
+__sdfEof..........SDF1              __SDFGETFUNCTABLE..SDF0
+__sdfGetValue.....SDF1              __sdfGoTop........SDF1
+__sdfNew..........SDF1              __sdfOpen.........SDF1
+__sdfPutValue.....SDF1              __sdfSetFieldExtent..SDF1
+__sdfSkip.........SDF1              __sdfStructSize...SDF1
+__sdfSuper........SDF1              __sdfSysName......SDF1
+__sdivd...........ccall             __sdivdr..........ccall
+__sdivs...........ccall             __sdivsr..........ccall
+__SECONDS.........OPS               __selection.......DBJUNCT
+__seqReg..........SEQ               __Set.............SET
+__setargv.........stdargv           __SETCENTU........_CENTURY
+__setenvp.........stdenvp           __SETFORMA........_GETSYS
+__SETFUNCT........_SETFUNC          __SetHandler......SET
+__SETHELPK........_HELPKEY          __SETPOS..........TERM
+__SETPOSBS........TERM              __SetStruct.......SET
+__sfcount.........SORTBLOC          __sfields.........SORTBLOC
+__slbase..........SORTBLOC          __sldd............ccall
+__sldl............ccall             __slds............ccall
+__sldt............ccall             __sldw............ccall
+__smovtmpesbx.....ifcall            __smovtmpessi.....ifcall
+__smuld...........ccall             __smuls...........ccall
+__SNAMES..........DBGAPI            __sodium..........ERRSYS1
+__sortAdvance.....SORTOF            __sortComplete....SORTOF
+__sortEnd.........SORTOF            __sortInit........SORTOF
+__sortSetField....SORTOF            __sortSort........SORTOF
+__SPACE...........OPS               __SPLANKTON.......PLANKTON
+__sptol...........STACK             __sptoq...........STACK
+__squ.............SQUAWK            __srbase..........SORTBLOC
+__SRCNAME.........DBGAPI            __srsize..........SORTBLOC
+__sstd............ccall             __sstdp...........ccall
+__ssts............ccall             __sstsp...........ccall
+__sstt............ccall             __ssttp...........ccall
+__ssubd...........ccall             __ssubdr..........ccall
+__ssubs...........ccall             __ssubsr..........ccall
+__stackbase.......VM                __stackslop.......VM
+__stack_exit......STACK             __stack_init......STACK
+__start_proc......WEEDBED           __START_SYM.......STARTSYM
+__storc...........EXTEND            __storclen........EXTEND
+__stords..........EXTEND            __storl...........EXTEND
+__stornd..........EXTEND            __storni..........EXTEND
+__stornl..........EXTEND            __STR1............OPS
+__STR2............OPS               __STR3............OPS
+__strminus........OPS               __SUB2............OPS
+__SUB3............OPS               __SymEVAL.........STACK
+__sym_init........SYMSYS            __sym_search......SYMSYS
+__syscall.........SYSCALL           __sysErrorLevel...INITEXIT
+__sysExit.........INITEXIT          __sysflags........STACK
+__sysHardInit.....HARDINIT          __sysInit.........INITEXIT
+__sysLevel........INITEXIT          __sysPostArgs.....INITEXIT
+__sysRegLow.......EVENT             __sysResume.......INITEXIT
+__sysSuspend......INITEXIT          __system..........RUN
+__s_order.........nation            __tbname..........TB
+__tbuff...........PICT              __tbuffPrep.......PICT
+__tbuffsize.......PICT              __tclen...........TCVT
+__tclose..........FILESYS           __tcmp............nation
+__tcommit.........FILESYS           __tcreat..........FILESYS
+__tcstr...........TCVT              __tctemp..........FILESYS
+__tcvt............TCVT              __tend............FILESYS
+__termhook........TERMINA           __termSLR.........TERM
+__terror..........FILESYS           __TEXTREST........_TEXT
+__TEXTSAVE........_TEXT             __thcount.........FILESYS
+__TIME............OPS               __tinit...........FILESYS
+__tisdevice.......FILESYS           __tlock...........FILESYS
+__tlseek..........FILESYS           __tmname..........FILESYS
+__TOGET...........GETS1             __topen...........FILESYS
+__tos.............STACK             __TPLANK..........PLANKTON
+__TRANS...........PICT              __tread...........FILESYS
+__trename.........FILESYS           __TRIM............OPS
+__tunlink.........FILESYS           __tversion........FILESYS
+__twrite..........FILESYS           __txaction........FILESYS
+__txclass.........FILESYS           __txerror.........FILESYS
+__txlocus.........FILESYS           __txopen..........TXOPEN
+__TYPE_...........macro             __u2hex...........ASUPPORT
+__umaskval........crt0dat           __upcase..........nation
+__UPPER...........OPS               __upref...........UPREF
+__uprefp..........UPREF             __v16.............VM
+__v2alias.........DBCMD1            __v32.............VM
+__VAL.............OPS               __vAlloc..........VMAPI
+__VALTYPE.........OPS               __VDict...........om
+__vFree...........VMAPI             __vHeapAlloc......VMAPI
+__vHeapDestroy....VMAPI             __vHeapFree.......VMAPI
+__vHeapLock.......VMAPI             __vHeapNew........VMAPI
+__vHeapResize.....VMAPI             __vHeapUnlock.....VMAPI
+__vLock...........VMAPI             __vLockCount......VMAPI
+__vmacro..........XMACRO            __vmAdd...........VM
+__vmAlloc.........VM                __vmAllocD........VM
+__vmAllocF........VM                __vmAllocO........VM
+__vmDirtyPtr......VM                __vmDiscard.......VM
+__vmFix...........VM                __vmFree..........VM
+__vmLock..........VM                __vmLockOvl.......VM
+__vmPendingOvl....VM                __vmPreAlloc......VM
+__vmPtr...........VM                __vmRealloc.......VM
+__vmSize..........VM                __vmStat..........VM
+__vmStatE.........VM                __vmStatN.........VM
+__vmTwo...........VM                __vmUnlock........VM
+__vmUnlockOvl.....VM                __vmXchg..........VM
+__vmXfr...........VM                __vRealloc........VMAPI
+__VSetDict........om                __vSize...........VMAPI
+__vUnlock.........VMAPI             __vUnwire.........VMAPI
+__vWire...........VMAPI             __waFuncTable.....WORKAREA
+__WAIT............_WAIT             __WAVEA_..........macro
+__WAVEF_..........macro             __WAVEL_..........macro
+__WAVEPOPF_.......macro             __WAVEPOPQ_.......macro
+__WAVEPOP_........macro             __WAVEP_..........macro
+__WAVEQ_..........macro             __WAVE_...........macro
+__weedbed.........WEEDBED           __weedend.........WEEDBED
+__weed_eatr.......WEEDBED           __WORD............OPS
+__Workareas.......DBJUNCT           __wrt2err.........wrt2err
+__WSYMBOL_........macro             __xalloc..........ALLOC
+__xappend.........DBCMD1            __XARGC...........INITEXIT
+__XARGV...........INITEXIT          __xcheck..........om
+__xdo.............PLANKTON          __xeq.............PLANKTON
+__xeval...........PLANKTON          __xfree...........ALLOC
+__xgrab...........ALLOC             __xgrip1..........om
+__xgrip2..........om                __xgrip3..........om
+__XHELP...........TERM              __xline...........STACK
+__xlock...........om                __xlt.............PLANKTON
+__xpage_read......DISKIO            __xpage_update....DISKIO
+__xpopf...........FIELD             __xpopm...........STACK
+__xpushf..........FIELD             __xpushm..........STACK
+__XRESTSCR........_SAVESCR          __xsafe...........om
+__XSAVESCR........_SAVESCR          __xsegmin.........om
+__xselect.........DBJUNCT           __xSetColor.......COLOR
+__xSetCursor......TERM              __xtran...........PICT
+__xunlock.........om                __xxlock..........om
+__YEAR............OPS               __ynstr...........nation
+__ytran...........PICT              __ztran...........PICT
+__zztran..........PICT              ___argc...........crt0dat
+___argv...........crt0dat           ___dbBuildTrans...DBCMD3
+___sympb..........WEEDBED           ___sympe..........WEEDBED
+
+
+crt0              Offset: 00000010H  Code and data size: 925H
+  __abrkp           __abrktb          __abrktbe         __acrtused
+  __aexit_rtn       __amsg_exit       __asizds          __astart
+  __atopsp          __cintDIV       
+
+crt0dat           Offset: 00000390H  Code and data size: 1c4H
+  _environ          _errno            _exit             __acfinfo
+  __aintdiv         __child           __cinit           __ctermsub
+  __doserrno        __dosvermajor     __dosverminor     __exit
+  __fac             __fpinit          __intno           __nfile
+  __oserr           __osfile          __osmajor         __osminor
+  __osmode          __osversion       __ovlflag         __ovlvec
+  __pgmptr          __psp             __pspadr          __umaskval
+  ___argc           ___argv         
+
+crt0fp            Offset: 00000a20H  Code and data size: 2fH
+  __fptrap        
+
+crt0msg           Offset: 00000b40H  Code and data size: acH
+  __acrtmsg         __adbgmsg         __FF_MSGBANNER  
+
+chksum            Offset: 00000d20H  Code and data size: 8fH
+  __nullcheck     
+
+nmsghdr           Offset: 00000ee0H  Code and data size: 61H
+  __NMSG_TEXT       __NMSG_WRITE    
+
+stdenvp           Offset: 00001040H  Code and data size: 7bH
+  __setenvp       
+
+stdargv           Offset: 00001180H  Code and data size: 1abH
+  __setargv       
+
+afhdiff           Offset: 00001440H  Code and data size: 2dH
+  __aFahdiff      
+
+hdiff             Offset: 00001500H  Code and data size: 5H
+  __ahdiff        
+
+diffhlp           Offset: 000015a0H  Code and data size: 0H
+  __AHINCR          __AHSHIFT       
+
+affaldiv          Offset: 000015f0H  Code and data size: 28H
+  __aFFaldiv      
+
+affalmul          Offset: 000016c0H  Code and data size: 28H
+  __aFFalmul        __aFFaulmul     
+
+afldiv            Offset: 000017a0H  Code and data size: 9cH
+  __aFldiv        
+
+aflmul            Offset: 000018c0H  Code and data size: 34H
+  __aFlmul          __aFulmul       
+
+aflshl            Offset: 00001990H  Code and data size: bH
+  __aFlshl        
+
+aflshr            Offset: 00001a20H  Code and data size: bH
+  __aFlshr        
+
+aflrem            Offset: 00001ab0H  Code and data size: a2H
+  __aFlrem        
+
+afulrem           Offset: 00001be0H  Code and data size: 6cH
+  __aFulrem       
+
+afuldiv           Offset: 00001ce0H  Code and data size: 61H
+  __aFuldiv       
+
+afnalmul          Offset: 00001dd0H  Code and data size: 24H
+  __aFNalmul        __aFNaulmul     
+
+afnaldiv          Offset: 00001eb0H  Code and data size: 24H
+  __aFNaldiv      
+
+fltuseda          Offset: 00001f80H  Code and data size: 2cH
+  __fltused       
+
+huge              Offset: 00002110H  Code and data size: 9H
+  _HUGE             __matherr_flag  
+
+ccall             Offset: 000021b0H  Code and data size: 5ecH
+  B$FCMP            B$FIL2            B$FILD            B$FIS2
+  B$FIST            B$FUST            OpTab             __dcvt
+  __eaddd           __eadds           __edivd           __edivdr
+  __edivs           __edivsr          __eldd            __eldl
+  __elds            __eldw            __emuld           __emuls
+  __estd            __estdp           __ests            __estsp
+  __esubd           __esubdr          __esubs           __esubsr
+  __fabs            __fadd            __faddd           __fadds
+  __fchs            __fcmp            __fcompp          __fdiv
+  __fdivd           __fdivdr          __fdivr           __fdivs
+  __fdivsr          __fdup            __fldd            __fldl
+  __flds            __fldt            __fldw            __fldz
+  __fmul            __fmuld           __fmuls           __fstd
+  __fstdp           __fsts            __fstsp           __fstt
+  __fsttp           __fsub            __fsubd           __fsubdr
+  __fsubr           __fsubs           __fsubsr          __ftol
+  __ftst            __fxch            __fxchq           __saddd
+  __sadds           __sdivd           __sdivdr          __sdivs
+  __sdivsr          __sldd            __sldl            __slds
+  __sldt            __sldw            __smuld           __smuls
+  __sstd            __sstdp           __ssts            __sstsp
+  __sstt            __ssttp           __ssubd           __ssubdr
+  __ssubs           __ssubsr        
+
+ccalle            Offset: 00002fd0H  Code and data size: f0H
+  $i4_errdiv0       $i4_errinf        $i4_errinvld      $i4_errminf
+  $i4_errpinf       $i8_errdiv0       $i8_errinf        $i8_errinvld
+  $i8_errminf       $i8_errpinf       $i8_errstack      __fcsp
+  __fpsignal      
+
+ifcall            Offset: 000032f0H  Code and data size: 23eH
+  $i4_result        $i8_result        __dcvtdisi        __dcvtst0
+  __dcvtst0a        __dmovtmpesbx     __dmovtmpessi     __fctmp
+  __fctopst         __fpmath          __fpsigadr        __smovtmpesbx
+  __smovtmpessi   
+
+cdisp             Offset: 000035a0H  Code and data size: 176H
+  __ctrandisp1      __ctrandisp2    
+
+cfin              Offset: 000038f0H  Code and data size: fdH
+  __fltin           __fltinf        
+
+cfout             Offset: 00003a60H  Code and data size: 70H
+  __fltout        
+
+ixcomp            Offset: 00003b70H  Code and data size: b8H
+  $i4_cmp           $i8_cmp         
+
+ixconv            Offset: 00003ce0H  Code and data size: 3dbH
+  $i4_8             $i4_fix           $i4_fixirnd       $i4_fixrnd
+  $i4_l             $i4_q             $i4_s             $i4_to_l
+  $i4_to_lirnd      $i4_to_lrnd       $i4_to_q          $i4_to_qirnd
+  $i4_to_qrnd       $i4_to_s          $i4_to_sirnd      $i4_to_srnd
+  $i4_to_w          $i4_to_wirnd      $i4_to_wrnd       $i4_w
+  $i8_4             $i8_fix           $i8_fixirnd       $i8_fixrnd
+  $i8_l             $i8_q             $i8_s             $i8_to_l
+  $i8_to_lirnd      $i8_to_lrnd       $i8_to_q          $i8_to_qirnd
+  $i8_to_qrnd       $i8_to_s          $i8_to_sirnd      $i8_to_srnd
+  $i8_to_w          $i8_to_wirnd      $i8_to_wrnd       $i8_w
+
+i4math            Offset: 00004470H  Code and data size: 305H
+  $i4_ac_hi         $i4_ac_lo         $i4_add           $i4_div
+  $i4_divrev        $i4_mul           $i4_norm          $i4_round
+  $i4_round_exp     $i4_round_flag    $i4_sub           $i4_subrev
+
+i8math            Offset: 000049b0H  Code and data size: 5e0H
+  $i8_ac_hi         $i8_ac_lo         $i8_add           $i8_div
+  $i8_divrev        $i8_mul           $i8_norm          $i8_round
+  $i8_round_exp     $i8_round_flag    $i8_sub           $i8_subrev
+
+i8tran            Offset: 00005280H  Code and data size: 160H
+  $i8_exp           $i8_expadjust     $i8_lgt           $i8_log
+
+i8powr            Offset: 00005680H  Code and data size: 1d7H
+  $i8_c_pwr         $i8_pf_pwr        $i8_pf_pwr_l      $i8_pwr
+  $i8_pwr_l       
+
+i8sqr             Offset: 00005bb0H  Code and data size: d4H
+  $i8_sqr         
+
+i8help            Offset: 00005d50H  Code and data size: 150H
+  $i8_addf          $i8_addfsi        $i8_arg           $i8_clearac
+  $i8_divf          $i8_divfsi        $i8_divr          $i8_divrdi
+  $i8_even          $i8_half          $i8_movac         $i8_movac_arg
+  $i8_movarg        $i8_movarg_ac     $i8_movtemp       $i8_mulf
+  $i8_mulfsi        $i8_one           $i8_poly          $i8_popac
+  $i8_poparg        $i8_popsi         $i8_pshac         $i8_psharg
+  $i8_pshsi         $i8_subf          $i8_subfsi        $i8_subr
+  $i8_subrdi        $i8_temp          $i8_two         
+
+i8trhlp           Offset: 000061e0H  Code and data size: 13cH
+  $i8_exphrange     $i8_expm1         $i8_expm1reduced  $i8_exprange
+  $i8_lnreduce      $i8_lnreduceac_hi                   $i8_log_hi
+  $i8_log_lo        $i8_overflowrange                   $i8_range
+  $i8_retone        $i8_retzero     
+
+i8comm            Offset: 00006630H  Code and data size: 84H
+  $i8_pzz           $i8_p_q           $i8_reduce        $i8_z
+  $i8_z2p_q         $i8_z3p_q         $i8_zz          
+
+i8tmul            Offset: 00006870H  Code and data size: 19aH
+  $i8_tmul          $i8_tpwr10      
+
+i8fin             Offset: 00006ab0H  Code and data size: 336H
+  $i8_implicit_exp  $i8_input         $i8_input_ws    
+
+i8fout            Offset: 00007040H  Code and data size: 1a2H
+  $i8_output      
+
+flrceil           Offset: 000072b0H  Code and data size: 7eH
+  _ceil             _floor          
+
+fmod              Offset: 00007440H  Code and data size: 6bH
+  _fmod           
+
+ctran             Offset: 000075d0H  Code and data size: 3aH
+  _exp              _log              _log10            _pow
+
+csqrt             Offset: 00007770H  Code and data size: fH
+  _sqrt           
+
+stdalloc          Offset: 00007840H  Code and data size: 42H
+  __myalloc       
+
+wrt2err           Offset: 00007960H  Code and data size: fH
+  __wrt2err       
+
+SORTBLOC          Offset: 00007a00H  Code and data size: 10H
+  __sfcount         __sfields         __slbase          __srbase
+  __srsize        
+
+ASUPPORT          Offset: 00007b30H  Code and data size: 2cfH
+  _stccpy           _stpblk           _stpchr           _strcat
+  _strcpy           _strlen           _strncpy          __asmcall
+  __bcmp            __bcopy           __bcopyf          __bmove
+  __bscan           __bset            __dosfunc         __lcopy
+  __u2hex         
+
+FILESYS           Offset: 00007f60H  Code and data size: 40aH
+  __dspace          __f_first         __f_next          __horror
+  __tclose          __tcommit         __tcreat          __tctemp
+  __tend            __terror          __thcount         __tinit
+  __tisdevice       __tlock           __tlseek          __tmname
+  __topen           __tread           __trename         __tunlink
+  __tversion        __twrite          __txaction        __txclass
+  __txerror         __txlocus       
+
+DATE              Offset: 00008670H  Code and data size: 826H
+  __dAlphaToDateDBF                   __dAlphaToDateFmt
+  __dDateToAlphaDBF                   __dDateToAlphaFmt
+  __dDateToDMYD     __dDMYToDate      __dSetEpoch       __dSetFmt
+  __dSysDate      
+
+OSDATE            Offset: 000092a0H  Code and data size: 52H
+  __osdate          __ostime        
+
+TXOPEN            Offset: 00009390H  Code and data size: 8a3H
+  FILE              __scan_filename   __txopen        
+
+GETENV            Offset: 00009fa0H  Code and data size: d5H
+  __getenv        
+
+LIM32             Offset: 0000a180H  Code and data size: 103H
+  __e_avail         __e_move          __e_preserve      __e_restore
+  __e_xchg          __getpfba         __mappage         __openpid
+  __pid_cls       
+
+DVA               Offset: 0000a370H  Code and data size: 529H
+  _matherr          __aton            __dvadd           __dvdiv
+  __dvfma           __dvfmi           __dvfml           __dvfmq
+  __dvinit          __dvmul           __dvsub           __dvtoi
+  __dvtol           __dvtoq           __lntoa           __ntoa
+
+DVDUMMY           Offset: 0000ac40H  Code and data size: 1dH
+  __cfltcvt         __cfltcvt_tab     __cftoe           __cftof
+  __cftog           __cropzeros       __fassign         __forcdecpt
+  __MSCONFLICT1     __positive      
+
+DVC               Offset: 0000ad90H  Code and data size: 5ecH
+  __dvabs           __dvdec           __dveq            __dveqz
+  __dvexp           __dvge            __dvgt            __dvinc
+  __dvint           __dvle            __dvlog           __dvlt
+  __dvltz           __dvmod           __dvne            __dvneg
+  __dvpow           __dvrnd           __dvsqr         
+
+SQUAWK            Offset: 0000b7f0H  Code and data size: 34H
+  __awk             __squ           
+
+INITEXIT          Offset: 0000b8b0H  Code and data size: 29eH
+  ERRORLEVEL        __QUIT            __sysErrorLevel   __sysExit
+  __sysInit         __sysLevel        __sysPostArgs     __sysResume
+  __sysSuspend      __XARGC           __XARGV         
+
+APPINIT           Offset: 0000bf60H  Code and data size: 384H
+  __aireg           __appMain       
+
+HARDINIT          Offset: 0000c5f0H  Code and data size: 30H
+  __sysHardInit   
+
+MAIN              Offset: 0000c6f0H  Code and data size: 9cH
+  C50R100           CLIPPER501        _main             _term
+
+UPREF             Offset: 0000c930H  Code and data size: 288H
+  __upref           __uprefp        
+
+_APPINI           Offset: 0000cd10H  Code and data size: 5eH
+  __APPINIT       
+
+RUN               Offset: 0000cf90H  Code and data size: 182H
+  __RUN             __system        
+
+SYSCALL           Offset: 0000d310H  Code and data size: 38H
+  __syscall       
+
+EVE               Offset: 0000d3f0H  Code and data size: 422H
+  __eveEntry        __evLow         
+
+EVENT             Offset: 0000dbb0H  Code and data size: f7fH
+  ALTD              SETCANCEL         __break_cycle     __evBreakEnable
+  __evDeregReceiver                   __event_init      __evKbdEntry
+  __evModalRead     __evPost          __evPostId        __evPostStruct
+  __evRegReceiverFunc                 __evRegType       __evScrollPause
+  __evSend          __evSendId        __evSendStruct    __evStrobe
+  __evTranslate     __sysRegLow     
+
+DYNC              Offset: 0000f440H  Code and data size: 45aH
+  __dynFreeModule   __dynGetNamedAddr                   __dynGetOrdAddr
+  __dynini          __dynInit         __dynLoadModule 
+
+DYNA              Offset: 0000fba0H  Code and data size: 46H
+  _dinit_init       _dmod_count       _dmod_table     
+
+DYNINA            Offset: 0000fce0H  Code and data size: 4H
+  __dynina        
+
+WEEDBED           Offset: 0000fd90H  Code and data size: 51H
+  __start_proc      __weedbed         __weedend         __weed_eatr
+  ___sympb          ___sympe        
+
+STARTSYM          Offset: 0000ff70H  Code and data size: 0H
+  __START_SYM     
+
+SYMSYS            Offset: 0000ffc0H  Code and data size: 678H
+  _weed_digestr     __chk_sym         __get_sym         __next_sym
+  __sym_init        __sym_search    
+
+STACK             Offset: 00010a60H  Code and data size: 19e0H
+  __actcount        __actinfo         __cEval0          __cEval1
+  __DropGrip        __eextent         __estat           __estatlow
+  __eval            __evalhigh        __fbase           __fixlen
+  __fzzcount        __GetGrip         __ibEvalTran      __ibPushTran
+  __igetm           __imvclean        __imvwipe         __iparams
+  __ipopm           __iprivates       __ipublics        __ipushblock
+  __ipushflr        __ipushlr         __ipushm          __ipushmr
+  __ipushsr         __isaveret        __isframe         __isinit
+  __ixblock         __izzact          __izzblock        __lbase
+  __line_num        __lparam          __mbp             __mcount
+  __mlink           __mstack          __mtop            __param
+  __pcount          __ptop            __pull1           __pull2
+  __pulln           __putc            __putcl           __putl
+  __putln           __putq            __putsym          __QQPUB
+  __retc            __retl            __retq            __sbase
+  __sptol           __sptoq           __stack_exit      __stack_init
+  __SymEVAL         __sysflags        __tos             __xline
+  __xpopm           __xpushm        
+
+FIELD             Offset: 00013420H  Code and data size: 4bcH
+  __fcheck          __ipopf           __ipopqf          __ipushf
+  __ipushqf         __ipushv          __xpopf           __xpushf
+
+EXTEND            Offset: 00013b60H  Code and data size: 9b3H
+  __exmback         __exmgrab         __parc            __parclen
+  __parcpeek        __parcsiz         __pards           __parinfa
+  __parinfo         __parl            __parnd           __parni
+  __parnl           __ret             __reta            __retclen
+  __retds           __retnd           __retni           __retnl
+  __storc           __storclen        __stords          __storl
+  __stornd          __storni          __stornl        
+
+CALL              Offset: 00014c30H  Code and data size: 1bcH
+  __icall         
+
+FGET              Offset: 00014f60H  Code and data size: 1f2H
+  FIELDGET          FIELDPOS          FIELDPUT        
+
+SEND              Offset: 00015320H  Code and data size: b3cH
+  __CLASSADD        __CLASSINS        __CLASSNAM        __CLASSNEW
+  __CLASSSEL        __isendp          __mdAdd           __mdAssociate
+  __mdCreate      
+
+TB                Offset: 00016410H  Code and data size: 11cH
+  PROCFILE          PROCLINE          PROCNAME          __tbname
+
+SET               Offset: 000166f0H  Code and data size: 5c4H
+  SET               __Set             __SetHandler      __SetStruct
+
+OPS               Offset: 00016fe0H  Code and data size: 1a10H
+  LEFT              __ASC             __AT              __CDOW
+  __CHR             __CMONTH          __CTOD            __DATE
+  __DAY             __DOW             __DTOC            __DTOS
+  __EMPTY           __EXPON           __INSTR           __INT
+  __LEFT            __LEN             __LOGQ            __LOWER
+  __LTRIM           __MAX             __MIN             __MODULUS
+  __MONTH           __QEXP            __QSQRT           __REPLICATE
+  __ROUND           __SECONDS         __SPACE           __STR1
+  __STR2            __STR3            __strminus        __SUB2
+  __SUB3            __TIME            __TRIM            __UPPER
+  __VAL             __VALTYPE         __WORD            __YEAR
+
+EXACTCMP          Offset: 000195d0H  Code and data size: f2H
+  __exactcmp      
+
+ACOPY             Offset: 000197f0H  Code and data size: 182H
+  ACOPY           
+
+ADEL              Offset: 00019af0H  Code and data size: e4H
+  ADEL            
+
+AINS              Offset: 00019d10H  Code and data size: f4H
+  AINS            
+
+ATAIL             Offset: 00019f40H  Code and data size: 3eH
+  ATAIL           
+
+MSAVE             Offset: 0001a0a0H  Code and data size: 600H
+  __MRESTORE        __MSAVE         
+
+MRELEASE          Offset: 0001aa40H  Code and data size: 234H
+  __MCLEAR          __MRELEASE        __MXRELEAS      
+
+ERRORSYS          Offset: 0001aef0H  Code and data size: 519H
+  ERRORSYS        
+
+_CENTURY          Offset: 0001b760H  Code and data size: 106H
+  __SETCENTU      
+
+ERRSYS0           Offset: 0001baa0H  Code and data size: 363H
+  __CreateErrorDict                 
+
+ERRSYS1           Offset: 0001c210H  Code and data size: 105eH
+  DOSERROR          ERRORBLOCK        ERRORNEW          NETERR
+  __afail           __eArg            __eCancel         __ECANDEFA
+  __ECANRETR        __ECANSUBS        __ECARGO          __ECLASSNA
+  __EDESCRIP        __eError          __eErrorp         __EFILENAM
+  __EGENCODE        __eNoAlias        __eNoFunc         __eNoMethod
+  __eNoVar          __eOp             __EOPERATI        __EOSCODE
+  __EPARAMS         __ePStack         __eRegNFHandler   __ErrorDict
+  __ESETCAND        __ESETCANR        __ESETCANS        __ESETCARG
+  __ESETDESC        __eSetDosError    __ESETFILE        __ESETGENC
+  __eSetNetErr      __ESETOPER        __ESETOSCO        __ESETPARA
+  __ESETSEVE        __ESETSUBC        __ESETSUBS        __ESETTRIE
+  __ESEVERIT        __ESUBCODE        __ESUBSYST        __ETRIES
+  __ierror          __neterr          __salt            __salty_dyn
+  __sodium        
+
+SEQ               Offset: 0001deb0H  Code and data size: 2c0H
+  __END_SEQ         __ibeginseq       __ibreakcont      __iendseq
+  __seqReg        
+
+AEVAL             Offset: 0001e2d0H  Code and data size: 164H
+  AEVAL           
+
+VERSION           Offset: 0001e5c0H  Code and data size: 79H
+  OS                VERSION         
+
+ALLOC             Offset: 0001e780H  Code and data size: 5feH
+  __AllocF          __CycleF          __FreeF           __FSegs
+  __LoneSegs        __xalloc          __xfree           __xgrab
+
+VM                Offset: 0001f170H  Code and data size: 38bcH
+  _DSNormal         _OverlayLevel     _OverlayLine      _OverlayTop
+  _Preserve1        _Preserve2        _ReceiverHandle   _SwapLowEventId
+  __DiskioDrop      __efault          __mem_exit        __mem_init
+  __mem_init2       __mem_resume      __mem_suspend     __OSegs
+  __stackbase       __stackslop       __v16             __v32
+  __vmAdd           __vmAlloc         __vmAllocD        __vmAllocF
+  __vmAllocO        __vmDirtyPtr      __vmDiscard       __vmFix
+  __vmFree          __vmLock          __vmLockOvl       __vmPendingOvl
+  __vmPreAlloc      __vmPtr           __vmRealloc       __vmSize
+  __vmStat          __vmStatE         __vmStatN         __vmTwo
+  __vmUnlock        __vmUnlockOvl     __vmXchg          __vmXfr
+
+VMAPI             Offset: 00023170H  Code and data size: 52aH
+  __vAlloc          __vFree           __vHeapAlloc      __vHeapDestroy
+  __vHeapFree       __vHeapLock       __vHeapNew        __vHeapResize
+  __vHeapUnlock     __vLock           __vLockCount      __vRealloc
+  __vSize           __vUnlock         __vUnwire         __vWire
+
+KMAP              Offset: 00023a80H  Code and data size: 1e9H
+  __kmapClear       __kmapScan        __kmapSet       
+
+SUBAL             Offset: 00023d70H  Code and data size: 24bH
+  __memSubAlloc     __memSubAllocFirst                  __memSubAvail
+  __memSubCheck     __memSubEmpty     __memSubExtent    __memSubFree
+  __memSubInfo      __memSubInit      __memSubMax       __memSubNext
+  __memSubReinit  
+
+OSMEM             Offset: 00024140H  Code and data size: 65H
+  __osAlloc         __osAllocDefSeg   __osAvail         __osSize
+
+OSME              Offset: 00024290H  Code and data size: 804H
+  __osStackBase   
+
+CMEM              Offset: 00024350H  Code and data size: 50H
+  _free             _malloc           __ffree           __fmalloc
+  __nfree           __nmalloc       
+
+MEMORY            Offset: 00024510H  Code and data size: 134H
+  MEMORY          
+
+MPAR              Offset: 000247b0H  Code and data size: 30bH
+  __parse_        
+
+XMACRO            Offset: 00024c30H  Code and data size: c4H
+  __bmacro          __macrop          __vmacro        
+
+VBLOCK            Offset: 00024e80H  Code and data size: 2dfH
+  FIELDBLOCK        FIELDWBLOC        MEMVARBLOC      
+
+MACROINA          Offset: 000253b0H  Code and data size: 13H
+  __macroina      
+
+PLANKTON          Offset: 000254c0H  Code and data size: 2447H
+  _CoerceDnums      _CoerceNums       _DbgEntry         _DbgExit
+  _ErrorBuild       _ErrorCycle       __0ABS            __0AND
+  __0ARRAYAT        __0ARRAYATI       __0ARRAYPUT       __0ARRAYPUTI
+  __0BEGIN_SEQ      __0BREAK          __0CALL           __0DEC
+  __0DIVIDE         __0DO             __0DOOP           __0EEQ
+  __0ENDPROC        __0END_SEQ        __0EQ             __0ERR
+  __0EVENTS         __0FALSE          __0FRAME          __0FUNC
+  __0GE             __0GT             __0INC            __0JDBG
+  __0JF             __0JFPT           __0JISW           __0JMP
+  __0JNEI           __0JT             __0JTPF           __0LE
+  __0LINE           __0LT             __0MAKEA          __0MAKELA
+  __0MINUS          __0MPOPF          __0MPOPM          __0MPOPQF
+  __0MPUSHA         __0MPUSHF         __0MPUSHM         __0MPUSHMR
+  __0MPUSHP         __0MPUSHQF        __0MPUSHV         __0MSYMBOL
+  __0MSYMF          __0MULT           __0NE             __0NEGATE
+  __0NOP            __0NOT            __0NULL           __0ONE1
+  __0OR             __0PARAMS         __0PCOUNT         __0PLUS
+  __0POP            __0POPF           __0POPFL          __0POPL
+  __0POPM           __0POPQF          __0POPS           __0PRIVATES
+  __0PUBLICS        __0PUSHA          __0PUSHBL         __0PUSHC
+  __0PUSHF          __0PUSHFL         __0PUSHFLR        __0PUSHI
+  __0PUSHL          __0PUSHLR         __0PUSHM          __0PUSHMR
+  __0PUSHN          __0PUSHP          __0PUSHQF         __0PUSHRV
+  __0PUSHS          __0PUSHSR         __0PUSHV          __0PUSHW
+  __0QSELF          __0SAVE_RET       __0SEND           __0SFRAME
+  __0SINIT          __0SYMBOL         __0SYMF           __0TRUE
+  __0UNDEF          __0XBLOCK         __0ZER0           __0ZZBLOCK
+  __dbgcomm         __ddo             __DPLANKTON       __DynBadNews
+  __dyn_getpp       __NoCode          __pflock          __pfversion
+  __PLANKTON        __plank_init      __SPLANKTON       __TPLANK
+  __xdo             __xeq             __xeval           __xlt
+
+VNONE             Offset: 00029700H  Code and data size: 148H
+  __ltable        
+
+VALL              Offset: 00029770H  Code and data size: 148H
+  _VALL           
+
+VOPS              Offset: 00029db0H  Code and data size: 120H
+  _VOPS           
+
+VDB               Offset: 0002a110H  Code and data size: 38H
+  _VDB            
+
+VDBG              Offset: 0002a290H  Code and data size: 48H
+  _VDBG           
+
+VMACRO            Offset: 0002a350H  Code and data size: 74H
+  _VMACRO         
+
+VPICT             Offset: 0002a4a0H  Code and data size: 124H
+  _VPICT          
+
+VTERM             Offset: 0002a530H  Code and data size: 148H
+  _VTERM          
+
+DYNAMIC           Offset: 0002a650H  Code and data size: 130H
+  __dyn_fname       __dyn_getnbrpages                   __dyn_getpage
+  __dyn_init        __dyn_release   
+
+DYNX              Offset: 0002a960H  Code and data size: 78eH
+  __dynxSLR         __dynx_read       __dyn_used      
+
+DYNXINA           Offset: 0002b700H  Code and data size: 15H
+  __dynxhook      
+
+INSTD             Offset: 0002b800H  Code and data size: 1dH
+  __instd_        
+
+OUTSTD            Offset: 0002b8a0H  Code and data size: 67aH
+  ALERT             OUTERR            OUTSTD            __alertP
+  __couterr         __coutstd         __errmsg          __errmsgn
+  __NONOALER        __outini          __postExtP        __preExtP
+
+GT                Offset: 0002c330H  Code and data size: 1ad0H
+  DISPBEGIN         DISPEND           __gtBeginWrite    __gtBox
+  __gtBoxD          __gtBoxS          __gtEndWrite      __gtFlushCursor
+  __gtGetColor      __gtGetCursor     __gtGetPos        __gtIsColor
+  __gtMaxCol        __gtMaxRow        __gtModalRead     __gtPostExt
+  __gtPreExt        __gtRectSize      __gtRepChar       __gtRest
+  __gtSave          __gtScrDim        __gtScroll        __gtSetBlink
+  __gtSetBorder     __gtSetColor      __gtSetCursor     __gtSetMode
+  __gtSetPos        __gtSetSnowFlag   __gtSLR           __gtWApp
+  __gtWCreate       __gtWCurrent      __gtWDestroy      __gtWFlash
+  __gtWPos          __gtWrite         __gtWriteAt       __gtWriteCon
+  __gtWVis        
+
+GX                Offset: 0002e940H  Code and data size: 86H
+  ISCOLOR           NOSNOW            SETMODE           __no_snow
+
+TERM              Offset: 0002eb60H  Code and data size: 1682H
+  DEVOUT            DISPOUT           LASTKEY           NEXTKEY
+  QOUT              QQOUT             SETKEY            SETPRC
+  _Now              __COL             __cQOut           __dbgtermx
+  __DEVPOS          __EJECT           __INKEY0          __INKEY1
+  __KEYBOARD        __modal_key       __nbuff           __PCOL
+  __PROW            __ROW             __SETPOS          __SETPOSBS
+  __termSLR         __XHELP           __xSetCursor    
+
+BOX               Offset: 00031210H  Code and data size: 18eH
+  DISPBOX         
+
+OLDCLEAR          Offset: 00031590H  Code and data size: c2H
+  __ATCLEAR         __CLEAR         
+
+OLDBOX            Offset: 000317f0H  Code and data size: 17aH
+  __BOX             __BOXD            __BOXS          
+
+TCVT              Offset: 00031b60H  Code and data size: 1ecH
+  __tclen           __tcstr           __tcvt          
+
+MAXROW            Offset: 00031ef0H  Code and data size: 28H
+  MAXCOL            MAXROW          
+
+COLOR             Offset: 00032060H  Code and data size: 7dcH
+  SETBLINK          SETCOLOR          _CParse           _sParse
+  __COLOR           __ColorCount      __Colors          __xSetColor
+
+SETCURS           Offset: 00032bb0H  Code and data size: 1aH
+  SETCURSOR       
+
+SAVEREST          Offset: 00032ce0H  Code and data size: 3c0H
+  RESTSCREEN        SAVESCREEN      
+
+_SAVESCR          Offset: 00033340H  Code and data size: 134H
+  __XRESTSCR        __XSAVESCR      
+
+SCROLL            Offset: 000337a0H  Code and data size: d4H
+  SCROLL          
+
+_WAIT             Offset: 000339d0H  Code and data size: 146H
+  __WAIT          
+
+ACCEPT            Offset: 00033d90H  Code and data size: 1e6H
+  __ACCEPT          __ACCEPTST      
+
+_INPUT            Offset: 00034170H  Code and data size: 73H
+  __INPUT         
+
+_SETFUNC          Offset: 00034430H  Code and data size: b3H
+  __SETFUNCT      
+
+_SETTA            Offset: 00034740H  Code and data size: 62H
+  SETTYPEAHE      
+
+_HELPKEY          Offset: 000349e0H  Code and data size: 83H
+  __SETHELPK      
+
+TERMINA           Offset: 00034cb0H  Code and data size: 15H
+  __termhook      
+
+GTINA             Offset: 00034db0H  Code and data size: 15H
+  __gthook        
+
+PICT              Offset: 00034ea0H  Code and data size: 1006H
+  DEVOUTPICT        TRANSFORM         __DateTemplate    __ParseAts
+  __PictLiteral     __tbuff           __tbuffPrep       __tbuffsize
+  __TRANS           __xtran           __ytran           __ztran
+  __zztran        
+
+GETS0             Offset: 00036470H  Code and data size: 750H
+  __GetDict         __GetSetup      
+
+GETS1             Offset: 00037350H  Code and data size: d00H
+  _DisplayTheGET    __GET             __GETA            __GETCDISP
+  __GETCOL          __GETCOLOR        __GETROW          __GETSETCO
+  __GETSETCS        __GETSETRO        __GETVARGE        __GETVARPU
+  __TOGET         
+
+GETS2             Offset: 00038850H  Code and data size: 1f2cH
+  _VGETSYS          __GETASSIG        __GETBACKS        __GETCHANG
+  __GETCLEAR        __GETDECPO        __GETDELET        __GETDISPL
+  __GETEND          __GETHOME         __GETINSER        __GETKILLF
+  __GETLEFT         __GETMINUS        __GETOVERS        __GETPOS
+  __GETREFOR        __GETREJEC        __GETRESET        __GETRIGHT
+  __GETRITED        __GETSETCH        __GETSETCL        __GETSETFO
+  __GETSETMI        __GETSETPO        __GETTYPE         __GETTYPEO
+  __GETUNTRA        __GETUPDAT        __GETWORDD        __GETWORDL
+  __GETWORDR      
+
+_GETMSG           Offset: 0003b990H  Code and data size: 80eH
+  GETNEW            __GETBADDA        __GETBLOCK        __GETBUFFE
+  __GETCARGO        __GETCLASS        __GETDWLEF        __GETEXITS
+  __GETHASFO        __GETNAME         __GETORIGI        __GETPICTU
+  __GETPOSTB        __GETPREBL        __GETREADE        __GETSETBL
+  __GETSETBU        __GETSETCA        __GETSETEX        __GETSETNA
+  __GETSETPB        __GETSETPI        __GETSETPR        __GETSETRE
+  __GETSUBX         __GETTODEC        __GETUNDO       
+
+_GETSYS           Offset: 0003cd80H  Code and data size: 1165H
+  GETACTIVE         GETAPPLYKE        GETDOSETKE        GETPOSTVAL
+  GETPREVALI        GETREADER         RANGECHECK        READEXIT
+  READINSERT        READMODAL         UPDATED           __KILLREAD
+  __SETFORMA      
+
+_READVAR          Offset: 0003e890H  Code and data size: 96H
+  READVAR         
+
+_ATPROMP          Offset: 0003eba0H  Code and data size: 55aH
+  __ATPROMPT        __MENUTO        
+
+_TEXT             Offset: 0003f4d0H  Code and data size: 134H
+  __TEXTREST        __TEXTSAVE      
+
+DBCMD0            Offset: 0003f8e0H  Code and data size: 8eaH
+  DBCLEARIND        DBCLOSEALL        DBCLOSEARE        DBCREATEIN
+  DBREINDEX         DBSETDRIVE        DBSETINDEX        DBUSEAREA
+  INDEXEXT          __dbcmdSLR        __dbGetFuncTable
+
+DBCMD2            Offset: 000406c0H  Code and data size: 2c6H
+  DBCLEARFIL        DBCLEARREL        DBFILTER          DBRELATION
+  DBRSELECT         DBSETFILTE        DBSETRELAT      
+
+DBCMD3            Offset: 00040c00H  Code and data size: 3d6H
+  __dbFieldIndex    __DBTRANS         __DBTRANSR        ___dbBuildTrans
+
+DBCMD4            Offset: 000411f0H  Code and data size: 282H
+  __DBARRANG      
+
+DBCMD5            Offset: 00041650H  Code and data size: daH
+  __DBSETFOU        __DBSETLOC      
+
+LUPDATE           Offset: 000418a0H  Code and data size: 120H
+  HEADER            LUPDATE           RECSIZE         
+
+DBNUBS            Offset: 00041b50H  Code and data size: 78H
+  __DBAPPEND        __DBCLEARI        __DBCLEARR        __DBCLOSE
+  __DBCLOSEA        __DBCOMMIT        __DBCOMMITA       __DBCREATI
+  __DBDELETE        __DBGOBOTT        __DBGOTO          __DBGOTOP
+  __DBRECALL        __DBREINDE        __DBSEEK          __DBSELECT
+  __DBSETFIL        __DBSETIND        __DBSETORD        __DBSETREL
+  __DBSKIP          __DBUNLALL        __DBUNLOCK        __DBUSE
+
+DBJUNCT           Offset: 00041f10H  Code and data size: 9cH
+  __selection       __Workareas       __xselect       
+
+DBCMDINA          Offset: 00042100H  Code and data size: 15H
+  __dbcmdhook     
+
+WORKAREA          Offset: 00042200H  Code and data size: 15b2H
+  __waFuncTable   
+
+DBSTRUCT          Offset: 00043f30H  Code and data size: 280H
+  DBSTRUCT        
+
+DBCREATE          Offset: 000443c0H  Code and data size: 570H
+  DBCREATE          __DBOPENSD      
+
+JOINLIST          Offset: 00044c40H  Code and data size: 30eH
+  __DOJOINLI        __JOINLIST      
+
+_DBLOCAT          Offset: 00045180H  Code and data size: 23eH
+  __DBCONTIN        __DBLOCATE      
+
+_DBSTRUX          Offset: 000456b0H  Code and data size: 3baH
+  __DBCOPYST        __DBCOPYXS        __DBCREATE      
+
+_DBCOPY           Offset: 00045e10H  Code and data size: 250H
+  __DBAPP           __DBCOPY        
+
+_DBJOIN           Offset: 00046380H  Code and data size: 31dH
+  __DBJOIN        
+
+_DBSORT           Offset: 000469d0H  Code and data size: 124H
+  __DBSORT        
+
+_DBTOTAL          Offset: 00046d90H  Code and data size: 34fH
+  __DBTOTAL       
+
+_DBUPDAT          Offset: 000473f0H  Code and data size: 16fH
+  __DBUPDATE      
+
+_FLEDIT           Offset: 000477d0H  Code and data size: 143H
+  __FLEDIT        
+
+_AFIELDS          Offset: 00047ba0H  Code and data size: 19bH
+  AFIELDS         
+
+_DBLIST           Offset: 00047f90H  Code and data size: 20aH
+  __DBLIST        
+
+DISKIO            Offset: 00048410H  Code and data size: cc4H
+  __diskioSLR       __page_append     __page_error      __page_flush
+  __page_got        __page_read       __page_readlock   __page_unlock
+  __page_update     __page_write      __xpage_read      __xpage_update
+
+DIOINA            Offset: 00049740H  Code and data size: 15H
+  __diskiohook    
+
+DBF1              Offset: 00049840H  Code and data size: 33f2H
+  __dbfAddField     __dbfAppend       __dbfBof          __dbfChildEnd
+  __dbfChildStart   __dbfChildSync    __dbfClose        __dbfCreate
+  __dbfDelete       __dbfDeleted      __dbfEof          __dbfFLock
+  __dbfFlush        __dbfForceRel     __dbfFound        __dbfGetValue
+  __dbfGetVarLen    __dbfGoBottom     __dbfGoCold       __dbfGoHot
+  __dbfGoto         __dbfGoTop        __dbfHeaderSize   __dbfInfo
+  __dbfLupdate      __dbfNew          __dbfOpen         __dbfPack
+  __dbfPlaceRec     __dbfPutRec       __dbfPutValue     __dbfRecall
+  __dbfReccount     __dbfRecno        __dbfRecSize      __dbfRLock
+  __dbfSetFieldExtent                 __dbfSetFilter    __dbfSkip
+  __dbfSkipRaw      __dbfSort         __dbfStructSize   __dbfSuper
+  __dbfSysName      __dbfTrans        __dbfTransRec     __dbfUnlock
+  __dbfZap        
+
+DBF0              Offset: 0004d850H  Code and data size: 1daH
+  _DBFINIT          __DBFGETFUNCTABLE                   __dbfPlaceRecP
+
+DBFDYN            Offset: 0004dec0H  Code and data size: 2dH
+  _VDBF           
+
+SORTOF            Offset: 0004dff0H  Code and data size: 1810H
+  _Merge            __sortAdvance     __sortComplete    __sortEnd
+  __sortInit        __sortSetField    __sortSort      
+
+_DBSDF            Offset: 00050040H  Code and data size: 1deH
+  __DBAPPSDF        __DBCOPYSD      
+
+_DBDELIM          Offset: 00050540H  Code and data size: 1e8H
+  __DBAPPDEL        __DBCOPYDE      
+
+DLM1              Offset: 00050a50H  Code and data size: 102dH
+  _sdwrite          __dlmAddField     __dlmAppend       __dlmClose
+  __dlmCreate       __dlmDelete       __dlmDeleted      __dlmEof
+  __dlmGetValue     __dlmGoTop        __dlmNew          __dlmOpen
+  __dlmPutValue     __dlmSetDelim     __dlmSetFieldExtent
+  __dlmSkip         __dlmStructSize   __dlmSuper        __dlmSysName
+
+DELIMDYN          Offset: 00051f10H  Code and data size: 31H
+  _VDELIM         
+
+SDF1              Offset: 00052050H  Code and data size: cc5H
+  __sdfAddField     __sdfAppend       __sdfClose        __sdfCreate
+  __sdfDelete       __sdfDeleted      __sdfEof          __sdfGetValue
+  __sdfGoTop        __sdfNew          __sdfOpen         __sdfPutValue
+  __sdfSetFieldExtent                 __sdfSkip         __sdfStructSize
+  __sdfSuper        __sdfSysName    
+
+SDFDYN            Offset: 00053180H  Code and data size: 2dH
+  _VSDF           
+
+SDF0              Offset: 000532b0H  Code and data size: 1d2H
+  _SDFINIT          __SDFGETFUNCTABLE                 
+
+DLM0              Offset: 000536e0H  Code and data size: 1d2H
+  _DLMINIT          __DLMGETFUNCTABLE                 
+
+PHILES            Offset: 00053b20H  Code and data size: 628H
+  FCLOSE            FCREATE           FERASE            FERROR
+  FOPEN             FREAD             FREADSTR          FRENAME
+  FSEEK             FWRITE          
+
+DBGAPI            Offset: 000545a0H  Code and data size: d64H
+  __BNAMES          __dbgAbort        __dbgActCount     __dbgActInfo
+  __dbgAssign       __dbgDispA        __dbgGetCommArea  __dbgStrToVal
+  __dbgValToStr     __dbgValType      __dbgVarInfo      __LNAMES
+  __SNAMES          __SRCNAME       
+
+DBGINIT           Offset: 00055b00H  Code and data size: 142H
+  dbgInit           __dbgina        
+
+_DBGMENU          Offset: 00056120H  Code and data size: 2865H
+  __DBGCLR          __DBGCMD          __DBGCMDS         __DBGCPICK
+  __DBGCTEXT        __DBGDOS          __DBGMBAR         __DBGMENU
+  __DBGMKEY         __DBGRESTS        __DBGSAVES        __DBGSCLR
+  __DBGSET          __DBGSTATE        __DBGTEXT       
+
+_DBGINSP          Offset: 00059690H  Code and data size: 28d0H
+  INSPECTCOL        __DBGDELP         __DBGERROR        __DBGFILE
+  __DBGINSP         __DBGLN           __DBGLOOK         __DBGPATH
+  __DBGPATHS        __DBGSETS         __DBGSS           __DBGSTEP
+  __DBGTABW         __DBGTERMA        __DBGTP           __DBGWFILE
+  __DBGWP         
+
+_DBFLIST          Offset: 0005d1b0H  Code and data size: 199fH
+  __DBFLIST       
+
+_DBGHELP          Offset: 0005f3f0H  Code and data size: 4e63H
+  __DBGHELP       
+
+DBCMD1            Offset: 00064780H  Code and data size: c02H
+  ALIAS             DBAPPEND          DBCOMMIT          DBCOMMITAL
+  DBDELETE          DBEVAL            DBGOBOTTOM        DBGOTO
+  DBGOTOP           DBRECALL          DBSEEK            DBSELECTAR
+  DBSETORDER        DBSKIP            DBUNLOCK          DBUNLOCKAL
+  INDEXKEY          INDEXORD          USED              __AXPRIN
+  __AXPROUT         __BOF             __DBPACK          __DBZAP
+  __DELETED         __EOF             __FCOUNT          __FIELDNAME
+  __FLOCK           __FOUND           __FSELECT0        __FSELECT1
+  __LASTREC         __LOCK            __RECNO           __v2alias
+  __xappend       
+
+om                Offset: 00065ad0H  Code and data size: 3437H
+  ARRAY             ASIZE             _ARRAYNEW         _BLOCKNEW
+  _BYTESNEW         _BYTESNEW2        _CSCANCHECK       _OSTRDUP
+  _VARRAY           _VARRAYLEN        _VARRAYX          _VSTR
+  _VSTR2            _VSTRCOLD         _VSTRLOCK         _VSTRUNLOCK
+  _VSTRX            __AADD            __cAt             __cAtAt
+  __cAtPut          __cAtPutStr       __cBecome         __cCopy
+  __cResize         __iarrayat        __iarrayc2        __iarrayput
+  __imakea          __imakela         __oBounds         __oCopy
+  __oEstimate       __oGen            __oGen0           __oGen1
+  __om_init         __opf             __opx             __oScavengeAll
+  __VDict           __VSetDict        __xcheck          __xgrip1
+  __xgrip2          __xgrip3          __xlock           __xsafe
+  __xsegmin         __xunlock         __xxlock        
+
+macro             Offset: 00069e10H  Code and data size: 49f8H
+  _Accessor         _ambigBlock       _dostuff          _D_red
+  _H_symbol         _macro_error      _N_start          _N_tran
+  _P_length         _rez_alias        _R_prod           _R_start
+  _R_symb           _stuff            _T_start          _T_tran
+  __dbgmacro        __lex_            __mac_immed       __TYPE_
+  __WAVEA_          __WAVEF_          __WAVEL_          __WAVEPOPF_
+  __WAVEPOPQ_       __WAVEPOP_        __WAVEP_          __WAVEQ_
+  __WAVE_           __WSYMBOL_      
+
+nation            Offset: 0006fa30H  Code and data size: 9b4H
+  __ch_type         __day_name        __errordesc       __locase
+  __month_name      __nascii          __ncopylc         __ncopyuc
+  __ndbcs           __nget            __nLexId          __nnexti
+  __node_search     __nprevi          __nput            __nScanId
+  __ntrimlen        __nversion        __scann           __scanw
+  __s_order         __tcmp            __upcase          __ynstr
